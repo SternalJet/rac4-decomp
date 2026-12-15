@@ -1,4 +1,3 @@
-/* Not matching yet: BYTES 15/276 (tools/try_func.py func_00548280 --diff). Not part of the build. */
 #include "common.h"
 
 extern s32 func_00547C10(s32);
@@ -12,15 +11,16 @@ f32 func_00548280(s32 arg0, s32 arg1) {
     s32 a;
     s32 b;
     s32 span;
+    s32 *new_var;
 
     if (arg1 == 0) {
         goto zero;
     }
-    if (arg1 > 0x1F) {
+    if (arg1 >= 0x20) {
         arg1 = 0x1F;
-    } else {
     }
-    if (arg1 <= -1) {
+    new_var = &arg1;
+    if ((*new_var) < 0) {
         arg1 = 0;
     }
     if (func_00548D28(arg1, 0)[0x28] == 0) {
