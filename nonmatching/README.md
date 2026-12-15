@@ -99,7 +99,6 @@ Best attempts at functions that do not match yet. They are not built; see
 | [`func_00137058`](core/func_00137058.c) | core | 160 | BYTES 8/160 |
 | [`func_0047EB98`](game/func_0047EB98.c) | game | 24 | BYTES 1/20 - the OR operand order (regmove tie); delay slot fixed by -fno-delayed-branch |
 | [`func_004DC200`](game/func_004DC200.c) | game | 200 | BYTES 10/200 |
-| [`func_00548280`](game/func_00548280.c) | game | 280 | BYTES 15/276 |
 | [`func_00146570`](core/func_00146570.c) | core | 200 | BYTES 11/200 |
 | [`func_L41_00446500`](shared/func_L41_00446500.c) | shared | 840 | BYTES 46/836 |
 | [`func_004AEE80`](game/func_004AEE80.c) | game | 744 | BYTES 41/744 |
