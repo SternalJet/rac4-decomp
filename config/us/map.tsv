@@ -3864,6 +3864,7 @@ func_004EFE28	src/game/004EFE28.c	match	func_004EFE28	main:.text:004EFE28:388,fr
 func_004EFEF8	src/pal/game/004EFEF8.c	other	-	-	0.00
 func_004F0220	src/game/004F0220.c	match	func_004F0220	main:.text:004F0220:8,frontbin:.text:004EEEB0:8	100.00
 func_004F0228	src/game/004F0228.c	match	func_004F0228	main:.text:004F0228:424,frontbin:.text:004EEEB8:424	100.00
+func_004F0600	src/game/004F0600.c	match	func_004F0600	main:.text:004F0600:76,frontbin:.text:004EF290:76	100.00
 func_004F0650	src/game/004F0650.c	match	func_004F0650	main:.text:004F0650:16,frontbin:.text:004EF2E0:16	100.00
 func_004F0660	src/game/004F0660.c	match	func_004F0660	main:.text:004F0660:276,frontbin:.text:004EF2F0:276	100.00
 func_004F0778	src/game/004F0778.c	match	func_004F0778	main:.text:004F0778:208,frontbin:.text:004EF408:208	100.00
@@ -4464,6 +4465,7 @@ func_0050D198	src/pal/game/0050D198.c	other	-	-	0.00
 func_0050D280	src/game/0050D280.c	match	func_0050D280	main:.text:0050D280:8,frontbin:.text:0050BF10:8	100.00
 func_0050D288	src/game/0050D288.c	match	func_0050D288	main:.text:0050D288:64,frontbin:.text:0050BF18:64	100.00
 func_0050D2C8	src/game/0050D2C8.c	match	func_0050D2C8	main:.text:0050D2C8:28,frontbin:.text:0050BF58:28	100.00
+func_0050D2E8	src/game/0050D2E8.c	match	func_0050D2E8	main:.text:0050D2E8:96,frontbin:.text:0050BF78:96	100.00
 func_0050D348	src/game/0050D348.c	match	func_0050D348	main:.text:0050D348:108,frontbin:.text:0050BFD8:108	100.00
 func_0050D3B8	src/game/0050D3B8.c	match	func_0050D3B8	main:.text:0050D3B8:72,frontbin:.text:0050C048:72	100.00
 func_0050D400	src/game/0050D400.c	match	func_0050D400	main:.text:0050D400:8,frontbin:.text:0050C090:8	100.00
@@ -14231,7 +14233,6 @@ func_004E7450	nonmatching/game/func_004E7450.c	near	func_004E7450	main:.text:004
 func_004E80F8	nonmatching/game/func_004E80F8.c	near	func_004E80F8	main:.text:004E80F8:112	0.00
 func_004EA6D0	nonmatching/game/func_004EA6D0.c	near	func_004EA6D0	main:.text:004EA6D0:192	41.67
 func_004ED688	nonmatching/game/func_004ED688.c	near	func_004ED688	main:.text:004ED688:288	97.57
-func_004F0600	nonmatching/game/func_004F0600.c	near	func_004F0600	main:.text:004F0600:76	90.79
 func_004F1E38	nonmatching/game/func_004F1E38.c	near	func_004F1E38	main:.text:004F1E38:100	0.00
 func_004F2268	nonmatching/game/func_004F2268.c	near	func_004F2268	main:.text:004F2268:88	76.14
 func_004F5700	nonmatching/game/func_004F5700.c	near	func_004F5700	main:.text:004F5700:360	95.28
@@ -14250,7 +14251,6 @@ func_004F9D38	nonmatching/game/func_004F9D38.c	near	func_004F9D38	main:.text:004
 func_00501AA0	nonmatching/game/func_00501AA0.c	near	func_00501AA0	main:.text:00501AA0:100	0.00
 func_005061D8	nonmatching/game/func_005061D8.c	near	func_005061D8	main:.text:005061D8:384	89.84
 func_0050CAC0	nonmatching/game/func_0050CAC0.c	near	func_0050CAC0	main:.text:0050CAC0:468	97.22
-func_0050D2E8	nonmatching/game/func_0050D2E8.c	near	func_0050D2E8	main:.text:0050D2E8:96	82.29
 func_0050E438	nonmatching/game/func_0050E438.c	near	func_0050E438	main:.text:0050E438:52	48.08
 func_00512F70	nonmatching/game/func_00512F70.c	near	func_00512F70	main:.text:00512F70:168	92.26
 func_005133C8	nonmatching/game/func_005133C8.c	near	func_005133C8	main:.text:005133C8:412	97.57
