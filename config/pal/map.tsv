@@ -450,7 +450,7 @@ func_001491C8	src/core/001491C8.c	match	func_001491C8	main:core.text:001491C8:64
 func_00149208	src/core/00149208.c	match	func_00149208	main:core.text:00149208:176	100.00
 func_001492B8	src/core/001492B8.c	match	func_001492B8	main:core.text:001492B8:164	100.00
 func_00149360	src/core/00149360.c	match	func_00149360	main:core.text:00149360:12	100.00
-func_00149370	src/pal/core/00149370.c	match	func_00149370	main:core.text:00149370:508	100.00
+func_00149370	src/core/00149370.c	match	func_00149370	main:core.text:00149370:508	100.00
 func_00149C00	src/core/00149C00.c	match	func_00149C00	main:core.text:00149C00:108	100.00
 func_00149F88	src/core/00149F88.c	match	func_00149F88	main:core.text:00149F88:80	100.00
 func_0014A050	src/core/0014A050.c	match	func_0014A050	main:core.text:0014A050:72	100.00
@@ -466,7 +466,7 @@ func_0014A5E8	src/core/0014A5E8.c	match	func_0014A5E8	main:core.text:0014A5E8:18
 func_0014A6A8	src/core/0014A6A8.c	match	func_0014A6A8	main:core.text:0014A6A8:32	100.00
 func_0014A848	src/core/0014A848.c	match	func_0014A848	main:core.text:0014A848:124	100.00
 func_0014A8C8	src/pal/core/0014A8C8.c	match	func_0014A8C8	main:core.text:0014A8C8:424	100.00
-func_0014AA70	src/pal/core/0014AA70.c	match	func_0014AA70	main:core.text:0014AA70:520	100.00
+func_0014AA70	src/core/0014AA70.c	match	func_0014AA70	main:core.text:0014AA70:520	100.00
 func_0014ADD8	src/core/0014ADD8.c	match	func_0014ADD8	main:core.text:0014ADD8:56	100.00
 func_0014AE10	src/pal/core/0014AE10.c	match	func_0014AE10	main:core.text:0014AE10:408	100.00
 func_0014AFA8	src/core/0014AFA8.c	match	func_0014AFA8	main:core.text:0014AFA8:96	100.00
@@ -517,7 +517,7 @@ func_0014ECA8	src/core/0014ECA8.c	match	func_0014ECA8	main:core.text:0014ECA8:31
 func_0014EDE0	src/core/0014EDE0.c	match	func_0014EDE0	main:core.text:0014EDE0:212	100.00
 func_0014F150	src/core/0014F150.c	match	func_0014F150	main:core.text:0014F150:292	100.00
 func_0014F378	src/core/0014F378.c	match	func_0014F378	main:core.text:0014F378:212	100.00
-func_0014FCE8	src/pal/core/0014FCE8.c	match	func_0014FCE8	main:core.text:0014FCE8:376	100.00
+func_0014FCE8	src/core/0014FCE8.c	match	func_0014FCE8	main:core.text:0014FCE8:376	100.00
 func_0014FE60	src/pal/core/0014FE60.c	match	func_0014FE60	main:core.text:0014FE60:252	100.00
 func_001501B0	src/core/001501B0.c	match	func_001501B0	main:core.text:001501B0:148	100.00
 func_00150248	src/core/00150248.c	match	func_00150248	main:core.text:00150248:176	100.00
@@ -1384,7 +1384,7 @@ func_00408B18	src/pal/game/00408B18.c	match	func_00408B18	main:.text:00408B18:20
 func_00408B30	src/pal/game/00408B30.c	match	func_00408B30	main:.text:00408B30:220,frontbin:.text:004088B0:220	100.00
 func_00408D28	src/pal/game/00408D28.c	match	func_00408D28	main:.text:00408D28:124,frontbin:.text:00408AA8:124	100.00
 func_00408DA8	src/pal/game/00408DA8.c	match	func_00408DA8	main:.text:00408DA8:148,frontbin:.text:00408B28:148	100.00
-func_00408E40	src/pal/game/00408E40.c	match	func_00408E40	main:.text:00408E40:172,frontbin:.text:00408BC0:172	100.00
+func_00408E40	src/game/00408E40.c	match	func_00408E40	main:.text:00408E40:172,frontbin:.text:00408BC0:172	100.00
 func_00409060	src/pal/game/00409060.c	match	func_00409060	main:.text:00409060:60,frontbin:.text:00408DE0:60	100.00
 func_00409370	src/pal/game/00409370.c	match	func_00409370	main:.text:00409370:28	100.00
 func_00409540	src/pal/game/00409540.c	match	func_00409540	main:.text:00409540:212,frontbin:.text:004092C0:212	100.00
@@ -1513,12 +1513,15 @@ func_004259B0	src/game/004259B0.c	match	func_00425BC0	main:.text:00425BC0:24,fro
 func_004259C8	src/game/004259C8.c	match	func_00425BD8	main:.text:00425BD8:24,frontbin:.text:00425958:24	100.00
 func_004259E0	src/game/004259E0.c	match	func_00425BF0	main:.text:00425BF0:16,frontbin:.text:00425970:16	100.00
 func_00427270	src/game/00427270.c	match	func_00427488	main:.text:00427488:8,frontbin:.text:00427208:8	100.00
+func_00427558	src/game/00427558.c	match	func_00427768	main:.text:00427768:276,frontbin:.text:004274E8:276	100.00
 func_00427768	src/pal/game/00427768.c	match	func_00427768	main:.text:00427768:276,frontbin:.text:004274E8:276	100.00
 func_004285C8	src/pal/game/004285C8.c	match	func_004285C8	main:.text:004285C8:196,frontbin:.text:00428348:196	100.00
 func_00428E80	src/pal/game/00428E80.c	match	func_00428E80	main:.text:00428E80:228,frontbin:.text:00428C00:228	100.00
 func_00429508	src/pal/game/00429508.c	match	func_00429508	main:.text:00429508:356,frontbin:.text:00429288:356	100.00
 func_00429820	src/pal/game/00429820.c	match	func_00429820	main:.text:00429820:36,frontbin:.text:004295A0:36	100.00
 func_00429BE8	src/game/00429BE8.c	match	func_00429E58	main:.text:00429E58:268,frontbin:.text:00429BD8:268	100.00
+func_00429D18	src/game/00429D18.c	match	func_00429F80	main:.text:00429F80:268,frontbin:.text:00429D00:268	100.00
+func_00429E38	src/game/00429E38.c	match	func_0042A0A0	main:.text:0042A0A0:152,frontbin:.text:00429E20:152	100.00
 func_00429E58	src/pal/game/00429E58.c	match	func_00429E58	main:.text:00429E58:268,frontbin:.text:00429BD8:268	100.00
 func_00429F80	src/pal/game/00429F80.c	match	func_00429F80	main:.text:00429F80:268,frontbin:.text:00429D00:268	100.00
 func_0042A0A0	src/pal/game/0042A0A0.c	match	func_0042A0A0	main:.text:0042A0A0:152,frontbin:.text:00429E20:152	100.00
@@ -1551,6 +1554,7 @@ func_00436970	src/game/00436970.c	match	func_00436E58	main:.text:00436E58:64,fro
 func_004369B0	src/game/004369B0.c	match	func_00436E98	main:.text:00436E98:64,frontbin:.text:00436C18:64	100.00
 func_004369F0	src/game/004369F0.c	match	func_00436ED8	main:.text:00436ED8:68,frontbin:.text:00436C58:68	100.00
 func_00436A38	src/game/00436A38.c	match	func_00436F20	main:.text:00436F20:160,frontbin:.text:00436CA0:160	100.00
+func_00436AD8	src/game/00436AD8.c	match	func_00436FC0	main:.text:00436FC0:196,frontbin:.text:00436D40:196	100.00
 func_00436C40	src/game/00436C40.c	match	func_00437140	main:.text:00437140:8,frontbin:.text:00436EC0:8	100.00
 func_00436C48	src/game/00436C48.c	match	func_00437140	main:.text:00437140:8,frontbin:.text:00436EC0:8	100.00
 func_00436C50	src/game/00436C50.c	match	func_00437140	main:.text:00437140:8,frontbin:.text:00436EC0:8	100.00
