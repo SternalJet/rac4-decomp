@@ -1158,7 +1158,6 @@ Best attempts at functions that do not match yet. They are not built; see
 | [`func_01ED1818`](pal/net/func_01ED1818.c) | pal/net | 784 | BYTES 517/784 (168 words differ). |
 | [`func_01ECA198`](pal/net/func_01ECA198.c) | pal/net | 832 | SIZE ours 828 / disc 832. |
 | [`func_L01_00491248`](pal/shared/func_L01_00491248.c) | pal/shared | 940 | SIZE ours 900 / disc 940. Different spawn search scheduling, VU0 spills, and register allocation. PAL table and callee bindings need audit. / |
-| [`func_0046BEC8`](game/func_0046BEC8.c) | game | 104 | BYTES 7/104 (6 words): register allocation only; retail keeps the base pointer in $v1 and the end pointer in $v0, ours swaps them. Permuter (no asm passes) found nothing clean |
 | [`func_004F0600`](game/func_004F0600.c) | game | 80 | BYTES 7/76 (3 words): only the scheduling of `ld $ra` around the D_00221EF0 store; the permuter matched only with an empty asm barrier between the two stores, which matched C may not use |
 | [`func_0050D2E8`](game/func_0050D2E8.c) | game | 96 | BYTES 17/96 (5 words): the order of the six stores after func_0050BE90; all 720 statement orders and 64 struct/raw-pointer mixes tried, none gives retail's 8, 30, 20, 44, 1C, 40 |
 | [`func_001469F8`](core/func_001469F8.c) | core | 104 | COMPILE: reads the hardware register 0x10002010 through a volatile hardcoded address (not allowed in matched C), and tools/ps2eeas_nops.py stops on the short bltz loop |
