@@ -64,7 +64,7 @@ func_0011EDC8	src/core/0011EDC8.c	match	func_0011EDC8	main:core.text:0011EDC8:30
 func_0011EF00	src/core/0011EF00.c	match	func_0011EF00	main:core.text:0011EF00:96	100.00
 func_0011EF60	src/core/0011EF60.c	match	func_0011EF60	main:core.text:0011EF60:80	100.00
 func_0011EFB0	src/core/0011EFB0.c	match	func_0011EFB0	main:core.text:0011EFB0:72	100.00
-func_0011EFF8	src/pal/core/0011EFF8.c	other	-	-	0.00
+func_0011EFF8	src/core/0011EFF8.c	match	func_0011EFF8	main:core.text:0011EFF8:828	100.00
 func_0011F338	src/core/0011F338.c	match	func_0011F338	main:core.text:0011F338:96	100.00
 func_0011F398	src/core/0011F398.c	match	func_0011F398	main:core.text:0011F398:64	100.00
 func_0011F3D8	src/core/0011F3D8.c	match	func_0011F3D8	main:core.text:0011F3D8:168	100.00
@@ -544,7 +544,6 @@ func_00152968	src/core/00152968.c	match	func_00152968	main:core.text:00152968:19
 func_00152A30	src/core/00152A30.c	match	func_00152A30	main:core.text:00152A30:196	100.00
 func_00152AF8	src/core/00152AF8.c	match	func_00152AF8	main:core.text:00152AF8:196	100.00
 func_00152BC8	src/core/00152BC8.c	match	func_00152BC8	main:core.text:00152BC8:244	100.00
-func_00152DB8	src/pal/core/00152DB8.c	other	-	-	0.00
 func_00152E58	src/core/00152E58.c	match	func_00152E58	main:core.text:00152E58:104	100.00
 func_00152EC0	src/core/00152EC0.c	match	func_00152EC0	main:core.text:00152EC0:64	100.00
 func_00152F00	src/core/00152F00.c	match	func_00152F00	main:core.text:00152F00:332	100.00
@@ -924,6 +923,7 @@ func_0015B7E0	src/core/0015B7E0.c	match	func_0015B7E0	main:core.text:0015B7E0:40
 func_0015B808	src/core/0015B808.c	match	func_0015B808	main:core.text:0015B808:64	100.00
 func_0015B960	src/core/0015B960.c	match	func_0015B960	main:core.text:0015B960:16	100.00
 func_0015B970	src/core/0015B970.c	match	func_0015B970	main:core.text:0015B970:172	100.00
+func_0015BA20	src/core/0015BA20.c	match	func_0015BA20	main:core.text:0015BA20:468	100.00
 func_0015BA30	src/pal/core/0015BA30.c	other	-	-	0.00
 func_0015BBF8	src/core/0015BBF8.c	match	func_0015BBF8	main:core.text:0015BBF8:96	100.00
 func_0015BC58	src/core/0015BC58.c	match	func_0015BC58	main:core.text:0015BC58:24	100.00
@@ -931,6 +931,7 @@ func_0015BC70	src/core/0015BC70.c	match	func_0015BC70	main:core.text:0015BC70:60
 func_0015BED0	src/core/0015BED0.c	match	func_0015BED0	main:core.text:0015BED0:24	100.00
 func_0015BEE8	src/core/0015BEE8.c	match	func_0015BEE8	main:core.text:0015BEE8:304	100.00
 func_0015C018	src/core/0015C018.c	match	func_0015C018	main:core.text:0015C018:220	100.00
+func_0015C0F8	src/core/0015C0F8.c	match	func_0015C0F8	main:core.text:0015C0F8:452	100.00
 func_0015C108	src/pal/core/0015C108.c	other	-	-	0.00
 func_0015C2C0	src/core/0015C2C0.c	match	func_0015C2C0	main:core.text:0015C2C0:24	100.00
 func_0015C6B0	src/core/0015C6B0.c	match	func_0015C6B0	main:core.text:0015C6B0:52	100.00
@@ -1173,7 +1174,7 @@ func_003F1000	src/pal/game/003F1000.c	other	-	-	0.00
 func_003F1020	src/game/003F1020.c	match	func_003F1020	main:.text:003F1020:20,frontbin:.text:003F0DA0:20	100.00
 func_003F38F8	src/game/003F38F8.c	match	func_003F38F8	main:.text:003F38F8:116,frontbin:.text:003F3678:116	100.00
 func_003F5648	src/game/003F5648.c	match	func_003F5648	main:.text:003F5648:240,frontbin:.text:003F53C8:240	100.00
-func_003F58C8	src/pal/game/003F58C8.c	other	-	-	0.00
+func_003F58C8	src/game/003F58C8.c	match	func_003F58C8	main:.text:003F58C8:544,frontbin:.text:003F5648:544	100.00
 func_003F6170	src/game/003F6170.c	match	func_003F6170	main:.text:003F6170:20,frontbin:.text:003F5EF0:20	100.00
 func_003F6188	src/game/003F6188.c	match	func_003F6188	main:.text:003F6188:100,frontbin:.text:003F5F08:100	100.00
 func_003F6278	src/game/003F6278.c	match	func_003F6278	main:.text:003F6278:504,frontbin:.text:003F5FF8:504	100.00
@@ -1186,9 +1187,9 @@ func_003F7160	src/pal/game/003F7160.c	other	-	-	0.00
 func_003F7180	src/game/003F7180.c	match	func_003F7180	main:.text:003F7180:132,frontbin:.text:003F6F00:132	100.00
 func_003F7208	src/game/003F7208.c	match	func_003F7208	main:.text:003F7208:132,frontbin:.text:003F6F88:132	100.00
 func_003F7478	src/game/003F7478.c	match	func_003F7478	main:.text:003F7478:64,frontbin:.text:003F71F8:64	100.00
-func_003F74B8	src/pal/game/003F74B8.c	other	-	-	0.00
-func_003F7890	src/pal/game/003F7890.c	other	-	-	0.00
-func_003F7B38	src/pal/game/003F7B38.c	other	-	-	0.00
+func_003F74B8	src/game/003F74B8.c	match	func_003F74B8	main:.text:003F74B8:980,frontbin:.text:003F7238:980	100.00
+func_003F7890	src/game/003F7890.c	match	func_003F7890	main:.text:003F7890:676,frontbin:.text:003F7610:676	100.00
+func_003F7B38	src/game/003F7B38.c	match	func_003F7B38	main:.text:003F7B38:832,frontbin:.text:003F78B8:832	100.00
 func_003F8670	src/game/003F8670.c	match	func_003F8670	main:.text:003F8670:24,frontbin:.text:003F83F0:24	100.00
 func_003F8688	src/game/003F8688.c	match	func_003F8688	main:.text:003F8688:40,frontbin:.text:003F8408:40	100.00
 func_003F9088	src/pal/game/003F9088.c	other	-	-	0.00
@@ -1291,7 +1292,7 @@ func_003FE9E8	src/pal/game/003FE9E8.c	other	-	-	0.00
 func_003FEB00	src/pal/game/003FEB00.c	other	-	-	0.00
 func_003FEBB8	src/pal/game/003FEBB8.c	other	-	-	0.00
 func_003FEC08	src/game/003FEC08.c	match	func_003FEC08	main:.text:003FEC08:104,frontbin:.text:003FE988:104	100.00
-func_003FF280	src/pal/game/003FF280.c	other	-	-	0.00
+func_003FF280	src/game/003FF280.c	match	func_003FF280	main:.text:003FF280:76,frontbin:.text:003FF000:76	100.00
 func_003FF2D0	src/game/003FF2D0.c	match	func_003FF2D0	main:.text:003FF2D0:140,frontbin:.text:003FF050:140	100.00
 func_003FF4F8	src/game/003FF4F8.c	match	func_003FF4F8	main:.text:003FF4F8:140,frontbin:.text:003FF278:140	100.00
 func_003FF720	src/pal/overlays/l00_multiplayer_menu/L00_005331D0.c	other	-	-	0.00
@@ -1406,7 +1407,7 @@ func_0040A210	src/game/0040A210.c	match	func_0040A210	main:.text:0040A210:68,fro
 func_0040A2A0	src/pal/game/0040A2A0.c	other	-	-	0.00
 func_0040A2E8	src/pal/game/0040A2E8.c	other	-	-	0.00
 func_0040A3F8	src/pal/game/0040A3F8.c	other	-	-	0.00
-func_0040A600	src/pal/game/0040A600.c	other	-	-	0.00
+func_0040A600	src/game/0040A600.c	match	func_0040A600	main:.text:0040A600:384,frontbin:.text:0040A380:384	100.00
 func_0040A780	src/game/0040A780.c	match	func_0040A780	main:.text:0040A780:140,frontbin:.text:0040A500:140	100.00
 func_0040A810	src/pal/game/0040A810.c	other	-	-	0.00
 func_0040A9D0	src/pal/game/0040A9D0.c	other	-	-	0.00
@@ -1425,7 +1426,7 @@ func_0040BA40	src/pal/game/0040BA40.c	other	-	-	0.00
 func_0040BAB8	src/game/0040BAB8.c	match	func_0040BAB8	main:.text:0040BAB8:104,frontbin:.text:0040B838:104	100.00
 func_0040CD40	src/pal/game/0040CD40.c	other	-	-	0.00
 func_0040D0B8	src/pal/game/0040D0B8.c	other	-	-	0.00
-func_0040D948	src/pal/game/0040D948.c	other	-	-	0.00
+func_0040D948	src/game/0040D948.c	match	func_0040D948	main:.text:0040D948:572,frontbin:.text:0040D6C8:572	100.00
 func_0040DB88	src/pal/game/0040DB88.c	other	-	-	0.00
 func_0040DE18	src/game/0040DE18.c	match	func_0040DE18	main:.text:0040DE18:76,frontbin:.text:0040DB98:76	100.00
 func_0040DE68	src/pal/game/0040DE68.c	other	-	-	0.00
@@ -1438,7 +1439,7 @@ func_0040EA70	src/game/0040EA70.c	match	func_0040EA70	main:.text:0040EA70:112,fr
 func_0040EAE0	src/game/0040EAE0.c	match	func_0040EAE0	main:.text:0040EAE0:144,frontbin:.text:0040E860:144	100.00
 func_0040EB70	src/pal/game/0040EB70.c	other	-	-	0.00
 func_0040ED08	src/pal/game/0040ED08.c	other	-	-	0.00
-func_0040EDE8	src/pal/game/0040EDE8.c	other	-	-	0.00
+func_0040EDE8	src/game/0040EDE8.c	match	func_0040EDE8	main:.text:0040EDE8:532,frontbin:.text:0040EB68:532	100.00
 func_0040F000	src/pal/game/0040F000.c	other	-	-	0.00
 func_0040F138	src/pal/game/0040F138.c	other	-	-	0.00
 func_0040F2D0	src/pal/game/0040F2D0.c	other	-	-	0.00
@@ -1476,6 +1477,7 @@ func_00415EC8	src/game/00415EC8.c	match	func_00415EC8	main:.text:00415EC8:120,fr
 func_00416EC8	src/game/00416EC8.c	match	func_00416EC8	main:.text:00416EC8:140,frontbin:.text:00416C48:140	100.00
 func_0041AC68	src/game/0041AC68.c	match	func_0041AC68	main:.text:0041AC68:124,frontbin:.text:0041A9E8:124	100.00
 func_0041C960	src/game/0041C960.c	match	func_0041C960	main:.text:0041C960:68,frontbin:.text:0041C6E0:68	100.00
+func_0041D388	src/game/0041D388.c	match	func_0041D388	main:.text:0041D388:468,frontbin:.text:0041D108:468	100.00
 func_0041D470	src/pal/game/0041D470.c	other	-	-	0.00
 func_0041D560	src/game/0041D560.c	match	func_0041D560	main:.text:0041D560:140,frontbin:.text:0041D2E0:140	100.00
 func_0041D7F0	src/game/0041D7F0.c	match	func_0041D7F0	main:.text:0041D7F0:108,frontbin:.text:0041D570:108	100.00
@@ -1484,6 +1486,7 @@ func_0041DA98	src/game/0041DA98.c	match	func_0041DA98	main:.text:0041DA98:364,fr
 func_0041DB98	src/pal/game/0041DB98.c	other	-	-	0.00
 func_0041E280	src/game/0041E280.c	match	func_0041E280	main:.text:0041E280:300,frontbin:.text:0041E000:300	100.00
 func_0041E390	src/pal/game/0041E390.c	other	-	-	0.00
+func_0041F908	src/game/0041F908.c	match	func_0041F908	main:.text:0041F908:520,frontbin:.text:0041F688:520	100.00
 func_0041FA20	src/pal/game/0041FA20.c	other	-	-	0.00
 func_0041FD80	src/game/0041FD80.c	match	func_0041FD80	main:.text:0041FD80:36,frontbin:.text:0041FB00:36	100.00
 func_00420950	src/pal/game/00420950.c	other	-	-	0.00
@@ -1516,6 +1519,7 @@ func_00427270	src/game/00427270.c	match	func_00427270	main:.text:00427270:8,fron
 func_00427768	src/pal/game/00427768.c	other	-	-	0.00
 func_004285C8	src/pal/game/004285C8.c	other	-	-	0.00
 func_00428E80	src/pal/game/00428E80.c	other	-	-	0.00
+func_004292A0	src/game/004292A0.c	match	func_004292A0	main:.text:004292A0:356,frontbin:.text:00429020:356	100.00
 func_00429508	src/pal/game/00429508.c	other	-	-	0.00
 func_00429820	src/pal/game/00429820.c	other	-	-	0.00
 func_00429BE8	src/game/00429BE8.c	match	func_00429BE8	main:.text:00429BE8:268,frontbin:.text:00429968:268	100.00
@@ -1527,6 +1531,7 @@ func_0042BA60	src/pal/game/0042BA60.c	other	-	-	0.00
 func_0042BB38	src/pal/game/0042BB38.c	other	-	-	0.00
 func_0042ED20	src/game/0042ED20.c	match	func_0042ED20	main:.text:0042ED20:12,frontbin:.text:0042EAA0:12	100.00
 func_0042ED30	src/game/0042ED30.c	match	func_0042ED30	main:.text:0042ED30:164,frontbin:.text:0042EAB0:164	100.00
+func_00430920	src/game/00430920.c	match	func_00430920	main:.text:00430920:652,frontbin:.text:004306A0:652	100.00
 func_00430C10	src/game/00430C10.c	match	func_00430C10	main:.text:00430C10:220,frontbin:.text:00430990:220	100.00
 func_00430D08	src/game/00430D08.c	match	func_00430D08	main:.text:00430D08:220,frontbin:.text:00430A88:220	100.00
 func_00430DA8	src/pal/game/00430DA8.c	other	-	-	0.00
@@ -1559,6 +1564,7 @@ func_00436FC0	src/pal/game/00436FC0.c	other	-	-	0.00
 func_00437148	src/pal/game/00437148.c	other	-	-	0.00
 func_00437150	src/pal/game/00437150.c	other	-	-	0.00
 func_00437158	src/pal/game/00437158.c	other	-	-	0.00
+func_00437CD8	src/game/00437CD8.c	match	func_00437CD8	main:.text:00437CD8:236,frontbin:.text:00437A58:236	100.00
 func_00437DC8	src/game/00437DC8.c	match	func_00437DC8	main:.text:00437DC8:8,frontbin:.text:00437B48:8	100.00
 func_00437DD0	src/game/00437DD0.c	match	func_00437DD0	main:.text:00437DD0:28,frontbin:.text:00437B50:28	100.00
 func_00437DF0	src/game/00437DF0.c	match	func_00437DF0	main:.text:00437DF0:28,frontbin:.text:00437B70:28	100.00
@@ -1633,6 +1639,7 @@ func_004470B0	src/pal/game/004470B0.c	other	-	-	0.00
 func_004471A8	src/pal/game/004471A8.c	other	-	-	0.00
 func_004473C0	src/game/004473C0.c	match	func_004473C0	main:.text:004473C0:212,frontbin:.text:00446A40:212	100.00
 func_00447498	src/game/00447498.c	match	func_00447498	main:.text:00447498:184,frontbin:.text:00446B18:184	100.00
+func_00447550	src/game/00447550.c	match	func_00447550	main:.text:00447550:1000,frontbin:.text:00446BD0:1000	100.00
 func_00447920	src/pal/game/00447920.c	other	-	-	0.00
 func_00447938	src/game/00447938.c	match	func_00447938	main:.text:00447938:80,frontbin:.text:00446FB8:80	100.00
 func_00447A00	src/pal/game/00447A00.c	other	-	-	0.00
@@ -1698,6 +1705,7 @@ func_00451230	src/game/00451230.c	match	func_00451230	main:.text:00451230:160,fr
 func_00452598	src/game/00452598.c	match	func_00452598	main:.text:00452598:256,frontbin:.text:00451C18:256	100.00
 func_00452698	src/game/00452698.c	match	func_00452698	main:.text:00452698:68,frontbin:.text:00451D18:68	100.00
 func_004526E0	src/game/004526E0.c	match	func_004526E0	main:.text:004526E0:172,frontbin:.text:00451D60:172	100.00
+func_00452790	src/game/00452790.c	match	func_00452790	main:.text:00452790:456,frontbin:.text:00451E10:456	100.00
 func_00452CB8	src/game/00452CB8.c	match	func_00452CB8	main:.text:00452CB8:184,frontbin:.text:00452338:184	100.00
 func_00452DC0	src/pal/game/00452DC0.c	other	-	-	0.00
 func_00452FB8	src/pal/game/00452FB8.c	other	-	-	0.00
@@ -1792,6 +1800,7 @@ func_0045E1E0	src/game/0045E1E0.c	match	func_0045E1E0	main:.text:0045E1E0:20,fro
 func_0045E1F8	src/game/0045E1F8.c	match	func_0045E1F8	main:.text:0045E1F8:88,frontbin:.text:0045D878:88	100.00
 func_0045E288	src/pal/game/0045E288.c	other	-	-	0.00
 func_0045E2D8	src/pal/game/0045E2D8.c	other	-	-	0.00
+func_0045E3D0	src/game/0045E3D0.c	match	func_0045E3D0	main:.text:0045E3D0:644,frontbin:.text:0045DA50:644	100.00
 func_0045E478	src/pal/game/0045E478.c	other	-	-	0.00
 func_0045E708	src/pal/game/0045E708.c	other	-	-	0.00
 func_0045E710	src/game/0045E710.c	match	func_0045E710	main:.text:0045E710:52,frontbin:.text:0045DD90:52	100.00
@@ -3376,6 +3385,7 @@ func_004CCFD8	src/game/004CCFD8.c	match	func_004CCFD8	main:.text:004CCFD8:44,fro
 func_004CD008	src/game/004CD008.c	match	func_004CD008	main:.text:004CD008:64,frontbin:.text:004CBCF8:64	100.00
 func_004CD188	src/pal/game/004CD188.c	other	-	-	0.00
 func_004CD2F0	src/pal/game/004CD2F0.c	other	-	-	0.00
+func_004CD368	src/game/004CD368.c	match	func_004CD368	main:.text:004CD368:648,frontbin:.text:004CC058:648	100.00
 func_004CD5F0	src/game/004CD5F0.c	match	func_004CD5F0	main:.text:004CD5F0:44,frontbin:.text:004CC2E0:44	100.00
 func_004CD620	src/game/004CD620.c	match	func_004CD620	main:.text:004CD620:144,frontbin:.text:004CC310:144	100.00
 func_004CD640	src/pal/game/004CD640.c	other	-	-	0.00
@@ -3803,6 +3813,7 @@ func_004E7E58	src/game/004E7E58.c	match	func_004E7E58	main:.text:004E7E58:528,fr
 func_004E7F28	src/pal/game/004E7F28.c	other	-	-	0.00
 func_004E8068	src/game/004E8068.c	match	func_004E8068	main:.text:004E8068:144,frontbin:.text:004E6CF8:144	100.00
 func_004E8298	src/game/004E8298.c	match	func_004E8298	main:.text:004E8298:52,frontbin:.text:004E6F28:52	100.00
+func_004E82D8	src/game/004E82D8.c	match	func_004E82D8	main:.text:004E82D8:340,frontbin:.text:004E6F68:340	100.00
 func_004E88B8	src/pal/game/004E88B8.c	other	-	-	0.00
 func_004E9200	src/pal/game/004E9200.c	other	-	-	0.00
 func_004EA5F0	src/game/004EA5F0.c	match	func_004EA5F0	main:.text:004EA5F0:100,frontbin:.text:004E9280:100	100.00
@@ -4101,6 +4112,7 @@ func_005005D8	src/game/005005D8.c	match	func_005005D8	main:.text:005005D8:12,fro
 func_005005E8	src/game/005005E8.c	match	func_005005E8	main:.text:005005E8:32,frontbin:.text:004FF278:32	100.00
 func_005005E8__pal	src/pal/game/005005E8.c	other	-	-	0.00
 func_00500608	src/game/00500608.c	match	func_00500608	main:.text:00500608:32,frontbin:.text:004FF298:32	100.00
+func_00500628	src/game/00500628.c	match	func_00500628	main:.text:00500628:496,frontbin:.text:004FF2B8:496	100.00
 func_00500818	src/game/00500818.c	match	func_00500818	main:.text:00500818:308,frontbin:.text:004FF4A8:308	100.00
 func_00500950	src/game/00500950.c	match	func_00500950	main:.text:00500950:52,frontbin:.text:004FF5E0:52	100.00
 func_00500988	src/game/00500988.c	match	func_00500988	main:.text:00500988:48,frontbin:.text:004FF618:48	100.00
@@ -5319,7 +5331,7 @@ func_01EB7220	src/net/01EB7220.c	match	func_01EB7220	main:net.text:01EB7220:104	
 func_01EB7288	src/net/01EB7288.c	match	func_01EB7288	main:net.text:01EB7288:36	100.00
 func_01EB72B0	src/net/01EB72B0.c	match	func_01EB72B0	main:net.text:01EB72B0:36	100.00
 func_01EB72D8	src/net/01EB72D8.c	match	func_01EB72D8	main:net.text:01EB72D8:36	100.00
-func_01EB7300	src/pal/net/01EB7300.c	other	-	-	0.00
+func_01EB7300	src/net/01EB7300.c	match	func_01EB7300	main:net.text:01EB7300:608	100.00
 func_01EB7560	src/net/01EB7560.c	match	func_01EB7560	main:net.text:01EB7560:524	100.00
 func_01EB7770	src/net/01EB7770.c	match	func_01EB7770	main:net.text:01EB7770:36	100.00
 func_01EB7798	src/net/01EB7798.c	match	func_01EB7798	main:net.text:01EB7798:204	100.00
@@ -5513,7 +5525,7 @@ func_01EC5888	src/net/01EC5888.c	match	func_01EC5888	main:net.text:01EC5888:388	
 func_01EC6150	src/net/01EC6150.c	match	func_01EC6150	main:net.text:01EC6150:160	100.00
 func_01EC6150__pal	src/pal/net/01EC6150.c	other	-	-	0.00
 func_01EC6498	src/net/01EC6498.c	match	func_01EC6498	main:net.text:01EC6498:44	100.00
-func_01EC64C8	src/pal/net/01EC64C8.c	other	-	-	0.00
+func_01EC64C8	src/net/01EC64C8.c	match	func_01EC64C8	main:net.text:01EC64C8:188	100.00
 func_01EC6588	src/pal/net/01EC6588.c	other	-	-	0.00
 func_01EC6728	src/net/01EC6728.c	match	func_01EC6728	main:net.text:01EC6728:68	100.00
 func_01EC6F00	src/pal/net/01EC6F00.c	other	-	-	0.00
@@ -5589,7 +5601,6 @@ func_01ECDB30	src/net/01ECDB30.c	match	func_01ECDB30	main:net.text:01ECDB30:424	
 func_01ECDCD8	src/net/01ECDCD8.c	match	func_01ECDCD8	main:net.text:01ECDCD8:36	100.00
 func_01ECDF68	src/pal/net/01ECDF68.c	other	-	-	0.00
 func_01ECE588	src/net/01ECE588.c	match	func_01ECE588	main:net.text:01ECE588:240	100.00
-func_01ECEB10	src/pal/net/01ECEB10.c	other	-	-	0.00
 func_01ECED98	src/net/01ECED98.c	match	func_01ECED98	main:net.text:01ECED98:304	100.00
 func_01ECEEC8	src/net/01ECEEC8.c	match	func_01ECEEC8	main:net.text:01ECEEC8:180	100.00
 func_01ECEF80	src/net/01ECEF80.c	match	func_01ECEF80	main:net.text:01ECEF80:168	100.00
@@ -6089,7 +6100,7 @@ func_01EE5574	src/net/01EE5574.c	match	func_01EE5574	main:net.text:01EE5574:8	10
 func_01EE557C	src/net/01EE557C.c	match	func_01EE557C	main:net.text:01EE557C:8	100.00
 func_01EE5584	src/net/01EE5584.c	match	func_01EE5584	main:net.text:01EE5584:8	100.00
 func_01EE558C	src/net/01EE558C.c	match	func_01EE558C	main:net.text:01EE558C:8	100.00
-func_01EE5594	src/pal/net/01EE5594.c	other	-	-	0.00
+func_01EE5594	src/net/01EE5594.c	match	func_01EE5594	main:net.text:01EE5594:204	100.00
 func_01EE57E4	src/net/01EE57E4.c	match	func_01EE57E4	main:net.text:01EE57E4:324	100.00
 func_01EE5928	src/net/01EE5928.c	match	func_01EE5928	main:net.text:01EE5928:8	100.00
 func_01EE5930	src/net/01EE5930.c	match	func_01EE5930	main:net.text:01EE5930:72	100.00
@@ -6440,7 +6451,6 @@ func_01EF76A4	src/net/01EF76A4.c	match	func_01EF76A4	main:net.text:01EF76A4:396	
 func_01EF7830	src/net/01EF7830.c	match	func_01EF7830	main:net.text:01EF7830:256	100.00
 func_01EF7930	src/net/01EF7930.c	match	func_01EF7930	main:net.text:01EF7930:28	100.00
 func_01EF794C	src/net/01EF794C.c	match	func_01EF794C	main:net.text:01EF794C:456	100.00
-func_01EF7C5C	src/pal/net/01EF7C5C.c	other	-	-	0.00
 func_01EF7CA8	src/net/01EF7CA8.c	match	func_01EF7CA8	main:net.text:01EF7CA8:40	100.00
 func_01EF7CD0	src/net/01EF7CD0.c	match	func_01EF7CD0	main:net.text:01EF7CD0:220	100.00
 func_01EF7DAC	src/net/01EF7DAC.c	match	func_01EF7DAC	main:net.text:01EF7DAC:60	100.00
@@ -7256,6 +7266,7 @@ func_L00_00508AA8	src/pal/overlays/l00_multiplayer_menu/L00_00508AA8.c	other	-	-
 func_L00_00508B10	src/pal/overlays/l00_multiplayer_menu/L00_00508B10.c	other	-	-	0.00
 func_L00_0050BA20	src/pal/overlays/l00_multiplayer_menu/L00_005339D0.c	other	-	-	0.00
 func_L00_0050BF38	src/overlays/l00_multiplayer_menu/L00_0050BF38.c	match	func_L00_0050BF38	level_00:.text:0050BF38:240	100.00
+func_L00_0050C1B8	src/overlays/l00_multiplayer_menu/L00_0050C1B8.c	match	func_L00_0050C1B8	level_00:.text:0050C1B8:544	100.00
 func_L00_0050C438	src/pal/overlays/l00_multiplayer_menu/L00_0050C438.c	other	-	-	0.00
 func_L00_0050C528	src/pal/overlays/l00_multiplayer_menu/L00_0050C528.c	other	-	-	0.00
 func_L00_0050C6B8	src/pal/overlays/l00_multiplayer_menu/L00_0050C6B8.c	other	-	-	0.00
@@ -7280,6 +7291,7 @@ func_L00_0050DB10	src/pal/overlays/l00_multiplayer_menu/L00_0050D2E8.c	other	-	-
 func_L00_0050DCA0	src/pal/overlays/l00_multiplayer_menu/L00_0050DCA0.c	other	-	-	0.00
 func_L00_0050DE30	src/pal/overlays/l00_multiplayer_menu/L00_0050DE30.c	other	-	-	0.00
 func_L00_0050DE50	src/overlays/l00_multiplayer_menu/L00_0050DE50.c	match	func_L00_0050DE50	level_00:.text:0050DE50:64	100.00
+func_L00_0050DE90	src/overlays/l00_multiplayer_menu/L00_0050DE90.c	match	func_L00_0050DE90	level_00:.text:0050DE90:980	100.00
 func_L00_0050DE98	src/pal/overlays/l00_multiplayer_menu/L00_0050D760.c	other	-	-	0.00
 func_L00_0050DF18	src/pal/overlays/l00_multiplayer_menu/L00_0050DF18.c	other	-	-	0.00
 func_L00_0050DFA0	src/pal/overlays/l00_multiplayer_menu/L00_0050DF18.c	other	-	-	0.00
@@ -7293,6 +7305,7 @@ func_L00_0050E390	src/pal/overlays/l00_multiplayer_menu/L00_0050E390.c	other	-	-
 func_L00_0050E768	src/pal/overlays/l00_multiplayer_menu/L00_0050E768.c	other	-	-	0.00
 func_L00_00510248	src/overlays/l00_multiplayer_menu/L00_00510248.c	match	func_L00_00510248	level_00:.text:00510248:48	100.00
 func_L00_00510500	src/overlays/l00_multiplayer_menu/L00_00510500.c	match	func_L00_00510500	level_00:.text:00510500:48	100.00
+func_L00_00510FF0	src/overlays/l00_multiplayer_menu/L00_00510FF0.c	match	func_L00_00510FF0	level_00:.text:00510FF0:152	100.00
 func_L00_005114F0	src/pal/overlays/l00_multiplayer_menu/L00_005114F0.c	other	-	-	0.00
 func_L00_005116E0	src/overlays/l00_multiplayer_menu/L00_005116E0.c	match	func_L00_005116E0	level_00:.text:005116E0:16	100.00
 func_L00_005116F0	src/overlays/l00_multiplayer_menu/L00_005116F0.c	match	func_L00_005116F0	level_00:.text:005116F0:16	100.00
@@ -7530,6 +7543,7 @@ func_L00_0051C1B8	src/overlays/l00_multiplayer_menu/L00_0051C1B8.c	match	func_L0
 func_L00_0051C3B0	src/overlays/l00_multiplayer_menu/L00_0051C3B0.c	match	func_L00_0051C3B0	level_00:.text:0051C3B0:180	100.00
 func_L00_0051C498	src/overlays/l00_multiplayer_menu/L00_0051C498.c	match	func_L00_0051C498	level_00:.text:0051C498:176	100.00
 func_L00_0051C640	src/overlays/l00_multiplayer_menu/L00_0051C640.c	match	func_L00_0051C640	level_00:.text:0051C640:220	100.00
+func_L00_0051C720	src/overlays/l00_multiplayer_menu/L00_0051C720.c	match	func_L00_0051C720	level_00:.text:0051C720:72	100.00
 func_L00_0051C768	src/overlays/l00_multiplayer_menu/L00_0051C768.c	match	func_L00_0051C768	level_00:.text:0051C768:28	100.00
 func_L00_0051C788	src/overlays/l00_multiplayer_menu/L00_0051C788.c	match	func_L00_0051C788	level_00:.text:0051C788:20	100.00
 func_L00_0051C790	src/pal/overlays/l00_multiplayer_menu/L00_0051C998.c	other	-	-	0.00
@@ -7804,6 +7818,7 @@ func_L00_00530840	src/pal/overlays/l00_multiplayer_menu/L00_00530760.c	other	-	-
 func_L00_00530BB8	src/pal/overlays/l00_multiplayer_menu/L00_00530BB8.c	other	-	-	0.00
 func_L00_00531020	src/pal/overlays/l00_multiplayer_menu/L00_00531020.c	other	-	-	0.00
 func_L00_005310E0	src/pal/overlays/l00_multiplayer_menu/L00_005310E0.c	other	-	-	0.00
+func_L00_00531120	src/overlays/l00_multiplayer_menu/L00_00531120.c	match	func_L00_00531120	level_00:.text:00531120:544	100.00
 func_L00_00531310	src/pal/overlays/l00_multiplayer_menu/L00_00531310.c	other	-	-	0.00
 func_L00_00531340	src/pal/overlays/l00_multiplayer_menu/L00_00531340.c	other	-	-	0.00
 func_L00_00531350	src/pal/overlays/l00_multiplayer_menu/L00_00531350.c	other	-	-	0.00
@@ -7853,6 +7868,7 @@ func_L00_00532FA8	src/pal/overlays/l00_multiplayer_menu/L00_00532D80.c	other	-	-
 func_L00_00533038	src/pal/overlays/l00_multiplayer_menu/L00_00533118.c	other	-	-	0.00
 func_L00_00533118	src/pal/overlays/l00_multiplayer_menu/L00_00533118.c	other	-	-	0.00
 func_L00_00533128	src/overlays/l00_multiplayer_menu/L00_00533128.c	match	func_L00_00533128	level_00:.text:00533128:8	100.00
+func_L00_00533130	src/overlays/l00_multiplayer_menu/L00_00533130.c	match	func_L00_00533130	level_00:.text:00533130:204	100.00
 func_L00_00533200	src/overlays/l00_multiplayer_menu/L00_00533200.c	match	func_L00_00533200	level_00:.text:00533200:32	100.00
 func_L00_005332A0	src/pal/overlays/l00_multiplayer_menu/L00_005331D0.c	other	-	-	0.00
 func_L00_005332F8	src/overlays/l00_multiplayer_menu/L00_005332F8.c	match	func_L00_005332F8	level_00:.text:005332F8:36	100.00
@@ -7870,11 +7886,12 @@ func_L00_00533508	src/pal/overlays/l00_multiplayer_menu/L00_00533508.c	other	-	-
 func_L00_00533548	src/overlays/l00_multiplayer_menu/L00_00533548.c	match	func_L00_00533548	level_00:.text:00533548:60	100.00
 func_L00_00533570	src/pal/overlays/l00_multiplayer_menu/L00_005331D0.c	other	-	-	0.00
 func_L00_00533588	src/overlays/l00_multiplayer_menu/L00_00533588.c	match	func_L00_00533588	level_00:.text:00533588:52	100.00
-func_L00_005335C0	src/pal/overlays/l00_multiplayer_menu/L00_005331D0.c	other	-	-	0.00
+func_L00_005335C0	src/overlays/l00_multiplayer_menu/L00_005335C0.c	match	func_L00_005335C0	level_00:.text:005335C0:60	100.00
 func_L00_005335D8	src/pal/overlays/l00_multiplayer_menu/L00_005335D8.c	other	-	-	0.00
 func_L00_00533600	src/overlays/l00_multiplayer_menu/L00_00533600.c	match	func_L00_00533600	level_00:.text:00533600:160	100.00
 func_L00_00533630	src/pal/overlays/l00_multiplayer_menu/L00_00533630.c	other	-	-	0.00
 func_L00_00533720	src/pal/overlays/l00_multiplayer_menu/L00_005331D0.c	other	-	-	0.00
+func_L00_00533778	src/overlays/l00_multiplayer_menu/L00_00533778.c	match	func_L00_00533778	level_00:.text:00533778:184	100.00
 func_L00_00533988	src/pal/overlays/l00_multiplayer_menu/L00_00533988.c	other	-	-	0.00
 func_L00_005339A0	src/pal/overlays/l00_multiplayer_menu/L00_005339A0.c	other	-	-	0.00
 func_L00_005339D0	src/pal/overlays/l00_multiplayer_menu/L00_005339D0.c	other	-	-	0.00
@@ -7898,6 +7915,7 @@ func_L00_00534458	src/pal/overlays/l00_multiplayer_menu/L00_00534458.c	other	-	-
 func_L00_00534530	src/pal/overlays/l00_multiplayer_menu/L00_00534530.c	other	-	-	0.00
 func_L00_005345D0	src/pal/overlays/l00_multiplayer_menu/L00_005345D0.c	other	-	-	0.00
 func_L00_00534670	src/pal/overlays/l00_multiplayer_menu/L00_00534670.c	other	-	-	0.00
+func_L00_005346D8	src/overlays/l00_multiplayer_menu/L00_005346D8.c	match	func_L00_005346D8	level_00:.text:005346D8:428	100.00
 func_L00_00534730	src/pal/overlays/l00_multiplayer_menu/L00_00534458.c	other	-	-	0.00
 func_L00_005347F0	src/pal/overlays/l00_multiplayer_menu/L00_00534458.c	other	-	-	0.00
 func_L00_00534888	src/overlays/l00_multiplayer_menu/L00_00534888.c	match	func_L00_00534888	level_00:.text:00534888:272	100.00
@@ -8020,6 +8038,7 @@ func_L00_0053C068	src/pal/overlays/l00_multiplayer_menu/L00_005388D0.c	other	-	-
 func_L00_0053C1F0	src/pal/overlays/l00_multiplayer_menu/L00_0053C1F0.c	other	-	-	0.00
 func_L00_0053C260	src/overlays/l00_multiplayer_menu/L00_0053C260.c	match	func_L00_0053C260	level_00:.text:0053C260:96	100.00
 func_L00_0053C2C0	src/overlays/l00_multiplayer_menu/L00_0053C2C0.c	match	func_L00_0053C2C0	level_00:.text:0053C2C0:68	100.00
+func_L00_0053C308	src/overlays/l00_multiplayer_menu/L00_0053C308.c	match	func_L00_0053C308	level_00:.text:0053C308:24	100.00
 func_L00_0053C320	src/overlays/l00_multiplayer_menu/L00_0053C320.c	match	func_L00_0053C320	level_00:.text:0053C320:84	100.00
 func_L00_0053C378	src/overlays/l00_multiplayer_menu/L00_0053C378.c	match	func_L00_0053C378	level_00:.text:0053C378:148	100.00
 func_L00_0053C410	src/overlays/l00_multiplayer_menu/L00_0053C410.c	match	func_L00_0053C410	level_00:.text:0053C410:128	100.00
@@ -8048,6 +8067,7 @@ func_L00_00540310	src/overlays/l00_multiplayer_menu/L00_00540310.c	match	func_L0
 func_L00_00540338	src/overlays/l00_multiplayer_menu/L00_00540338.c	match	func_L00_00540338	level_00:.text:00540338:96	100.00
 func_L00_005403B8	src/overlays/l00_multiplayer_menu/L00_005403B8.c	match	func_L00_005403B8	level_00:.text:005403B8:24	100.00
 func_L00_005403D0	src/overlays/l00_multiplayer_menu/L00_005403D0.c	match	func_L00_005403D0	level_00:.text:005403D0:552	100.00
+func_L00_005405F8	src/overlays/l00_multiplayer_menu/L00_005405F8.c	match	func_L00_005405F8	level_00:.text:005405F8:392	100.00
 func_L00_00540780	src/overlays/l00_multiplayer_menu/L00_00540780.c	match	func_L00_00540780	level_00:.text:00540780:104	100.00
 func_L00_005407E8	src/overlays/l00_multiplayer_menu/L00_005407E8.c	match	func_L00_005407E8	level_00:.text:005407E8:88	100.00
 func_L00_00540868	src/overlays/l00_multiplayer_menu/L00_00540868.c	match	func_L00_00540868	level_00:.text:00540868:248	100.00
@@ -8194,6 +8214,7 @@ func_L00_00553678	src/overlays/l00_multiplayer_menu/L00_00553678.c	match	func_L0
 func_L00_005539B0	src/pal/overlays/l00_multiplayer_menu/L00_005539B0.c	other	-	-	0.00
 func_L00_00553A90	src/pal/overlays/l00_multiplayer_menu/L00_005539B0.c	other	-	-	0.00
 func_L00_00553C68	src/overlays/l00_multiplayer_menu/L00_00553C68.c	match	func_L00_00553C68	level_00:.text:00553C68:240	100.00
+func_L00_00553D58	src/overlays/l00_multiplayer_menu/L00_00553D58.c	match	func_L00_00553D58	level_00:.text:00553D58:108	100.00
 func_L00_00553DC8	src/overlays/l00_multiplayer_menu/L00_00553DC8.c	match	func_L00_00553DC8	level_00:.text:00553DC8:100	100.00
 func_L00_00553F60	src/overlays/l00_multiplayer_menu/L00_00553F60.c	match	func_L00_00553F60	level_00:.text:00553F60:136	100.00
 func_L00_00553FE8	src/overlays/l00_multiplayer_menu/L00_00553FE8.c	match	func_L00_00553FE8	level_00:.text:00553FE8:40	100.00
@@ -8211,6 +8232,7 @@ func_L00_00554AE0	src/pal/overlays/l00_multiplayer_menu/L00_00554AE0.c	other	-	-
 func_L00_00556F28	src/overlays/l00_multiplayer_menu/L00_00556F28.c	match	func_L00_00556F28	level_00:.text:00556F28:176	100.00
 func_L00_005573D8	src/pal/overlays/l00_multiplayer_menu/L00_005573D8.c	other	-	-	0.00
 func_L00_00558D28	src/overlays/l00_multiplayer_menu/L00_00558D28.c	match	func_L00_00558D28	level_00:.text:00558D28:240	100.00
+func_L00_00558FA8	src/overlays/l00_multiplayer_menu/L00_00558FA8.c	match	func_L00_00558FA8	level_00:.text:00558FA8:544	100.00
 func_L00_00559228	src/pal/overlays/l00_multiplayer_menu/L00_0050C438.c	other	-	-	0.00
 func_L00_00559318	src/pal/overlays/l00_multiplayer_menu/L00_0050C528.c	other	-	-	0.00
 func_L00_005594A8	src/pal/overlays/l00_multiplayer_menu/L00_005594A8.c	other	-	-	0.00
@@ -8225,6 +8247,7 @@ func_L00_0055A860	src/pal/overlays/l00_multiplayer_menu/L00_0050D2E8.c	other	-	-
 func_L00_0055A950	src/pal/overlays/l00_multiplayer_menu/L00_0050D2E8.c	other	-	-	0.00
 func_L00_0055AAE0	src/pal/overlays/l00_multiplayer_menu/L00_0055AAE0.c	other	-	-	0.00
 func_L00_0055AB58	src/overlays/l00_multiplayer_menu/L00_0055AB58.c	match	func_L00_0055AB58	level_00:.text:0055AB58:64	100.00
+func_L00_0055AB98	src/overlays/l00_multiplayer_menu/L00_0055AB98.c	match	func_L00_0055AB98	level_00:.text:0055AB98:980	100.00
 func_L00_0055AC70	src/pal/overlays/l00_multiplayer_menu/L00_0055AC70.c	other	-	-	0.00
 func_L00_0055ACD8	src/pal/overlays/l00_multiplayer_menu/L00_0050D760.c	other	-	-	0.00
 func_L00_0055AD40	src/pal/overlays/l00_multiplayer_menu/L00_0055AD40.c	other	-	-	0.00
@@ -8232,6 +8255,8 @@ func_L00_0055AD60	src/pal/overlays/l00_multiplayer_menu/L00_0050DF18.c	other	-	-
 func_L00_0055ADE8	src/pal/overlays/l00_multiplayer_menu/L00_0050DF18.c	other	-	-	0.00
 func_L00_0055B098	src/pal/overlays/l00_multiplayer_menu/L00_0055B098.c	other	-	-	0.00
 func_L00_0055B470	src/pal/overlays/l00_multiplayer_menu/L00_0055B470.c	other	-	-	0.00
+func_L00_0055B558	src/overlays/l00_multiplayer_menu/L00_0055B558.c	match	func_L00_0055B558	level_00:.text:0055B558:500	100.00
+func_L00_0055B750	src/overlays/l00_multiplayer_menu/L00_0055B750.c	match	func_L00_0055B750	level_00:.text:0055B750:304	100.00
 func_L00_0055BA58	src/pal/overlays/l00_multiplayer_menu/L00_0055BA58.c	other	-	-	0.00
 func_L00_0055BC50	src/pal/overlays/l00_multiplayer_menu/L00_0055BC50.c	other	-	-	0.00
 func_L00_0055BD50	src/overlays/l00_multiplayer_menu/L00_0055BD50.c	match	func_L00_0055BD50	level_00:.text:0055BD50:24	100.00
@@ -8244,6 +8269,9 @@ func_L00_0055C550	src/pal/overlays/l00_multiplayer_menu/L00_0055C550.c	other	-	-
 func_L00_0055C780	src/pal/overlays/l00_multiplayer_menu/L00_0055C4B8.c	other	-	-	0.00
 func_L00_0055C7B0	src/pal/overlays/l00_multiplayer_menu/L00_0055C7B0.c	other	-	-	0.00
 func_L00_0055C818	src/pal/overlays/l00_multiplayer_menu/L00_0055C818.c	other	-	-	0.00
+func_L00_0055C840	src/overlays/l00_multiplayer_menu/L00_0055C840.c	match	func_L00_0055C840	level_00:.text:0055C840:152	100.00
+func_L00_0055CA98	src/overlays/l00_multiplayer_menu/L00_0055CA98.c	match	func_L00_0055CA98	level_00:.text:0055CA98:184	100.00
+func_L00_0055CC48	src/overlays/l00_multiplayer_menu/L00_0055CC48.c	match	func_L00_0055CC48	level_00:.text:0055CC48:92	100.00
 func_L00_0055CD40	src/pal/overlays/l00_multiplayer_menu/L00_0055CD40.c	other	-	-	0.00
 func_L00_0055CEC0	src/pal/overlays/l00_multiplayer_menu/L00_0055CEC0.c	other	-	-	0.00
 func_L00_0055CF98	src/pal/overlays/l00_multiplayer_menu/L00_0055CF98.c	other	-	-	0.00
@@ -8260,6 +8288,7 @@ func_L00_00560CF8	src/pal/overlays/l00_multiplayer_menu/L00_0055D050.c	other	-	-
 func_L00_00560DF8	src/pal/overlays/l00_multiplayer_menu/L00_0055D050.c	other	-	-	0.00
 func_L00_00560F10	src/pal/overlays/l00_multiplayer_menu/L00_0055D050.c	other	-	-	0.00
 func_L00_00560FB0	src/pal/overlays/l00_multiplayer_menu/L00_0055D050.c	other	-	-	0.00
+func_L00_00564000	src/overlays/l00_multiplayer_menu/L00_00564000.c	match	func_L00_00564000	level_00:.text:00564000:184	100.00
 func_L00_00564428	src/pal/overlays/l00_multiplayer_menu/L00_00564428.c	other	-	-	0.00
 func_L00_005645B8	src/pal/overlays/l00_multiplayer_menu/L00_005645B8.c	other	-	-	0.00
 func_L00_00564690	src/pal/overlays/l00_multiplayer_menu/L00_005645B8.c	other	-	-	0.00
@@ -8407,6 +8436,7 @@ func_L00_005969C8	src/overlays/shared/L00_005969C8.c	match	func_L00_005969C8	lev
 func_L00_005969E8	src/overlays/shared/L00_005969E8.c	match	func_L00_005969E8	level_00:.text:005969E8:28	100.00
 func_L00_00596A08	src/overlays/shared/L00_00596A08.c	match	func_L00_00596A08	level_00:.text:00596A08:28	100.00
 func_L00_00597628	src/pal/overlays/shared/L00_00597628.c	other	-	-	0.00
+func_L00_00597960	src/overlays/shared/L00_00597960.c	match	func_L00_00597960	level_00:.text:00597960:1044	100.00
 func_L00_00598018	src/overlays/shared/L00_00598018.c	match	func_L00_00598018	level_00:.text:00598018:244	100.00
 func_L00_00598498	src/pal/overlays/shared/L00_00598498.c	other	-	-	0.00
 func_L00_00598518	src/pal/overlays/shared/L00_00598518.c	other	-	-	0.00
@@ -8452,6 +8482,7 @@ func_L00_005AB248	src/overlays/shared/L00_005AB248.c	match	func_L00_005AB248	lev
 func_L00_005AB350	src/overlays/shared/L00_005AB350.c	match	func_L00_005AB350	level_00:.text:005AB350:32	100.00
 func_L00_005AB468	src/overlays/shared/L00_005AB468.c	match	func_00446B68	level_00:.text:005AB468:232	100.00
 func_L00_005AB550	src/overlays/shared/L00_005AB550.c	match	func_L00_005AB550	level_00:.text:005AB550:36	100.00
+func_L00_005AB588	src/overlays/shared/L00_005AB588.c	match	func_L00_005AB588	level_00:.text:005AB588:444	100.00
 func_L00_005AB748	src/overlays/shared/L00_005AB748.c	match	func_L00_005AB748	level_00:.text:005AB748:8	100.00
 func_L00_005ABA70	src/pal/overlays/shared/L00_005ABA70.c	other	-	-	0.00
 func_L00_005AC050	src/pal/overlays/shared/L00_005AC050.c	other	-	-	0.00
@@ -8494,6 +8525,7 @@ func_L00_005C07E8	src/overlays/shared/L00_005C07E8.c	match	func_L00_005C07E8	lev
 func_L00_005C0860	src/overlays/shared/L00_005C0860.c	match	func_L00_005C0860	level_00:.text:005C0860:28	100.00
 func_L00_005C0880	src/overlays/l00_multiplayer_menu/L00_005C0880.c	match	func_L00_005C0880	level_00:.text:005C0880:108	100.00
 func_L00_005C0E00	src/overlays/shared/L00_005C0E00.c	match	func_L00_005C0E00	level_00:.text:005C0E00:28	100.00
+func_L00_005C1050	src/overlays/l00_multiplayer_menu/L00_005C1050.c	match	func_L00_005C1050	level_00:.text:005C1050:576	100.00
 func_L00_005C1290	src/overlays/l00_multiplayer_menu/L00_005C1290.c	match	func_L00_005C1290	level_00:.text:005C1290:84	100.00
 func_L00_005C12E8	src/overlays/l00_multiplayer_menu/L00_005C12E8.c	match	func_L00_005C12E8	level_00:.text:005C12E8:316	100.00
 func_L00_005C1428	src/overlays/l00_multiplayer_menu/L00_005C1428.c	match	func_L00_005C1428	level_00:.text:005C1428:180	100.00
@@ -8706,6 +8738,7 @@ func_L00_00605A20	src/overlays/shared/L00_00605A20.c	match	func_L00_00605A20	lev
 func_L00_00605A70	src/pal/overlays/l00_multiplayer_menu/L00_00605A70.c	other	-	-	0.00
 func_L00_00605B58	src/pal/overlays/l00_multiplayer_menu/L00_00605B58.c	other	-	-	0.00
 func_L00_00605C40	src/pal/overlays/shared/L00_00605C40.c	other	-	-	0.00
+func_L00_00606718	src/overlays/shared/L00_00606718.c	match	func_L00_00606718	level_00:.text:00606718:164	100.00
 func_L00_00607228	src/overlays/shared/L00_00607228.c	match	func_L00_00607228	level_00:.text:00607228:108	100.00
 func_L00_006085F8	src/pal/overlays/shared/L00_006085F8.c	other	-	-	0.00
 func_L00_006088B8	src/overlays/shared/L00_006088B8.c	match	func_L00_006088B8	level_00:.text:006088B8:1720	100.00
@@ -8717,6 +8750,7 @@ func_L00_0060A1B8	src/overlays/shared/L00_0060A1B8.c	match	func_L00_0060A1B8	lev
 func_L00_0060BDF8	src/overlays/shared/L00_0060BDF8.c	match	func_L00_0060BDF8	level_00:.text:0060BDF8:8	100.00
 func_L00_0060BF58	src/pal/overlays/shared/L00_0060BF58.c	other	-	-	0.00
 func_L00_0060C6D0	src/pal/overlays/shared/L00_0060C6D0.c	other	-	-	0.00
+func_L00_0060CC90	src/overlays/shared/L00_0060CC90.c	match	func_L00_0060CC90	level_00:.text:0060CC90:272	100.00
 func_L00_0060D020	src/pal/overlays/shared/L00_0060D020.c	other	-	-	0.00
 func_L00_0060D1B8	src/pal/overlays/shared/L00_0060D1B8.c	other	-	-	0.00
 func_L00_0060E080	src/pal/overlays/shared/L00_0060E080.c	other	-	-	0.00
@@ -8732,6 +8766,7 @@ func_L00_00612368	src/overlays/shared/L00_00612368.c	match	func_L00_00612368	lev
 func_L00_006129D0	src/overlays/shared/L00_006129D0.c	match	func_L00_006129D0	level_00:.text:006129D0:56	100.00
 func_L00_00612E20	src/pal/overlays/shared/L00_00612E20.c	other	-	-	0.00
 func_L00_006131C0	src/overlays/shared/L00_006131C0.c	match	func_L00_006131C0	level_00:.text:006131C0:140	100.00
+func_L00_00613250	src/overlays/shared/L00_00613250.c	match	func_L00_00613250	level_00:.text:00613250:368	100.00
 func_L00_00613C78	src/overlays/shared/L00_00613C78.c	match	func_L00_00613C78	level_00:.text:00613C78:96	100.00
 func_L00_00613FD0	src/pal/overlays/shared/L00_00613FD0.c	other	-	-	0.00
 func_L00_006140B8	src/overlays/shared/L00_006140B8.c	match	func_L00_006140B8	level_00:.text:006140B8:60	100.00
@@ -8879,6 +8914,7 @@ func_L00_0062F980	src/overlays/shared/L00_0062F980.c	match	func_L00_0062F980	lev
 func_L00_0062FBB0	src/pal/overlays/shared/L00_0062FBB0.c	other	-	-	0.00
 func_L00_00631800	src/overlays/shared/L00_00631800.c	match	func_L00_00631800	level_00:.text:00631800:92	100.00
 func_L00_00631860	src/overlays/shared/L00_00631860.c	match	func_L00_00631860	level_00:.text:00631860:8	100.00
+func_L00_006319B8	src/overlays/shared/L00_006319B8.c	match	func_L00_006319B8	level_00:.text:006319B8:120	100.00
 func_L00_00631CD0	src/overlays/shared/L00_00631CD0.c	match	func_L00_00631CD0	level_00:.text:00631CD0:336	100.00
 func_L00_00634BF8	src/pal/overlays/shared/L00_00634BF8.c	other	-	-	0.00
 func_L00_00634C70	src/pal/overlays/shared/L00_00634C70.c	other	-	-	0.00
@@ -9502,6 +9538,7 @@ func_L00_006BEA78	src/pal/overlays/shared/L00_006BEA78.c	other	-	-	0.00
 func_L00_006BEC80	src/overlays/shared/L00_006BEC80.c	match	func_L00_006BEC80	level_00:.text:006BEC80:32	100.00
 func_L00_006BF048	src/overlays/shared/L00_006BF048.c	match	func_L00_006BF048	level_00:.text:006BF048:132	100.00
 func_L00_006C2808	src/overlays/shared/L00_006C2808.c	match	func_L00_006C2808	level_00:.text:006C2808:204	100.00
+func_L00_006C6600	src/overlays/shared/L00_006C6600.c	match	func_L00_006C6600	level_00:.text:006C6600:436	100.00
 func_L00_006C69F0	src/overlays/shared/L00_006C69F0.c	match	func_L00_006C69F0	level_00:.text:006C69F0:180	100.00
 func_L00_006C9FD0	src/pal/overlays/shared/L00_006C9FD0.c	other	-	-	0.00
 func_L00_006CA288	src/overlays/shared/L00_006CA288.c	match	func_L00_006CA288	level_00:.text:006CA288:104	100.00
@@ -9619,6 +9656,7 @@ func_L00_006F6E68	src/overlays/shared/L00_006F6E68.c	match	func_L00_006F6E68	lev
 func_L00_006F6FE0	src/overlays/shared/L00_006F6FE0.c	match	func_L00_006F6FE0	level_00:.text:006F6FE0:300	100.00
 func_L00_006F7110	src/overlays/shared/L00_006F7110.c	match	func_L00_006F7110	level_00:.text:006F7110:264	100.00
 func_L00_006F7218	src/overlays/shared/L00_006F7218.c	match	func_L00_006F7218	level_00:.text:006F7218:176	100.00
+func_L00_006F72D0	src/overlays/shared/L00_006F72D0.c	match	func_L00_006F72D0	level_00:.text:006F72D0:800	100.00
 func_L00_006F75F8	src/pal/overlays/shared/L00_006F75F8.c	other	-	-	0.00
 func_L00_006F8E98	src/overlays/shared/L00_006F8E98.c	match	func_L00_006F8E98	level_00:.text:006F8E98:144	100.00
 func_L00_006F9A40	src/pal/overlays/shared/L00_006F9A40.c	other	-	-	0.00
@@ -10011,6 +10049,7 @@ func_L00_00713690	src/overlays/l00_multiplayer_menu/L00_00713690.c	match	func_L0
 func_L00_00713698	src/pal/overlays/l00_multiplayer_menu/L00_00713698.c	other	-	-	0.00
 func_L00_007136A8	src/overlays/l00_multiplayer_menu/L00_007136A8.c	match	func_L00_007136A8	level_00:.text:007136A8:20	100.00
 func_L00_007136C0	src/overlays/l00_multiplayer_menu/L00_007136C0.c	match	func_L00_007136C0	level_00:.text:007136C0:8	100.00
+func_L00_007136C8	src/overlays/l00_multiplayer_menu/L00_007136C8.c	match	func_L00_007136C8	level_00:.text:007136C8:672	100.00
 func_L00_00713968	src/overlays/l00_multiplayer_menu/L00_00713968.c	match	func_L00_00713968	level_00:.text:00713968:204	100.00
 func_L00_007139B0	src/pal/overlays/l00_multiplayer_menu/L00_007139B0.c	other	-	-	0.00
 func_L00_00713A78	src/pal/overlays/l00_multiplayer_menu/L00_00713A78.c	other	-	-	0.00
@@ -10093,6 +10132,7 @@ func_L00_007151F8	src/overlays/l00_multiplayer_menu/L00_007151F8.c	match	func_L0
 func_L00_00715270	src/overlays/l00_multiplayer_menu/L00_00715270.c	match	func_L00_00715270	level_00:.text:00715270:116	100.00
 func_L00_00715298	src/pal/overlays/l00_multiplayer_menu/L00_00715298.c	other	-	-	0.00
 func_L00_007152E8	src/overlays/l00_multiplayer_menu/L00_007152E8.c	match	func_L00_007152E8	level_00:.text:007152E8:72	100.00
+func_L00_00715508	src/overlays/l00_multiplayer_menu/L00_00715508.c	match	func_L00_00715508	level_00:.text:00715508:320	100.00
 func_L00_00715648	src/overlays/l00_multiplayer_menu/L00_00715648.c	match	func_L00_00715648	level_00:.text:00715648:76	100.00
 func_L00_00715698	src/overlays/l00_multiplayer_menu/L00_00715698.c	match	func_L00_00715698	level_00:.text:00715698:8	100.00
 func_L00_007156A0	src/overlays/l00_multiplayer_menu/L00_007156A0.c	match	func_L00_007156A0	level_00:.text:007156A0:36	100.00
@@ -10305,6 +10345,7 @@ func_L00_007229C8	src/pal/overlays/l00_multiplayer_menu/L00_007229C8.c	other	-	-
 func_L00_00722AD0	src/overlays/l00_multiplayer_menu/L00_00722AD0.c	match	func_L00_00722AD0	level_00:.text:00722AD0:40	100.00
 func_L00_00722C68	src/overlays/l00_multiplayer_menu/L00_00722C68.c	match	func_L00_00722C68	level_00:.text:00722C68:64	100.00
 func_L00_00722CA8	src/overlays/l00_multiplayer_menu/L00_00722CA8.c	match	func_L00_00722CA8	level_00:.text:00722CA8:76	100.00
+func_L00_00722CF8	src/overlays/l00_multiplayer_menu/L00_00722CF8.c	match	func_L00_00722CF8	level_00:.text:00722CF8:1272	100.00
 func_L00_007231F0	src/overlays/shared/L00_007231F0.c	match	func_L00_007231F0	level_00:.text:007231F0:28	100.00
 func_L00_00723210	src/overlays/l00_multiplayer_menu/L00_00723210.c	match	func_L00_00723210	level_00:.text:00723210:144	100.00
 func_L00_00723D80	src/overlays/l00_multiplayer_menu/L00_00723D80.c	match	func_L00_00723D80	level_00:.text:00723D80:40	100.00
@@ -10314,6 +10355,7 @@ func_L00_00724DE0	src/overlays/l00_multiplayer_menu/L00_00724DE0.c	match	func_L0
 func_L00_00725150	src/overlays/l00_multiplayer_menu/L00_00725150.c	match	func_L00_00725150	level_00:.text:00725150:52	100.00
 func_L00_00725188	src/overlays/l00_multiplayer_menu/L00_00725188.c	match	func_L00_00725188	level_00:.text:00725188:456	100.00
 func_L00_00725A48	src/pal/overlays/l00_multiplayer_menu/L00_00725A48.c	other	-	-	0.00
+func_L00_00725AF8	src/overlays/l00_multiplayer_menu/L00_00725AF8.c	match	func_L00_00725AF8	level_00:.text:00725AF8:1792	100.00
 func_L00_00725FF8	src/pal/overlays/l00_multiplayer_menu/L00_00725FF8.c	other	-	-	0.00
 func_L00_00726200	src/overlays/l00_multiplayer_menu/L00_00726200.c	match	func_L00_00726200	level_00:.text:00726200:40	100.00
 func_L00_00726218	src/pal/overlays/l00_multiplayer_menu/L00_00726218.c	other	-	-	0.00
@@ -10363,6 +10405,7 @@ func_L00_0072E600	src/overlays/shared/L00_0072E600.c	match	func_L00_0072E600	lev
 func_L00_0072EC10	src/pal/overlays/l00_multiplayer_menu/L00_0072EC10.c	other	-	-	0.00
 func_L00_0072EED0	src/overlays/l00_multiplayer_menu/L00_0072EED0.c	match	func_L00_0072EED0	level_00:.text:0072EED0:152	100.00
 func_L00_0072EF68	src/overlays/l00_multiplayer_menu/L00_0072EF68.c	match	func_L00_0072EF68	level_00:.text:0072EF68:12	100.00
+func_L00_0072EF78	src/overlays/l00_multiplayer_menu/L00_0072EF78.c	match	func_L00_0072EF78	level_00:.text:0072EF78:2312	100.00
 func_L00_0072F888	src/overlays/l00_multiplayer_menu/L00_0072F888.c	match	func_L00_0072F888	level_00:.text:0072F888:1372	100.00
 func_L00_0072FDF0	src/overlays/l00_multiplayer_menu/L00_0072FDF0.c	match	func_L00_0072FDF0	level_00:.text:0072FDF0:80	100.00
 func_L00_0072FFF8	src/pal/overlays/l00_multiplayer_menu/L00_0072FFF8.c	other	-	-	0.00
@@ -10370,6 +10413,7 @@ func_L00_007301F0	src/overlays/l00_multiplayer_menu/L00_007301F0.c	match	func_L0
 func_L00_00730760	src/overlays/shared/L00_00730760.c	match	func_L00_00730760	level_00:.text:00730760:28	100.00
 func_L00_00730B60	src/overlays/l00_multiplayer_menu/L00_00730B60.c	match	func_L00_00730B60	level_00:.text:00730B60:192	100.00
 func_L00_00730C20	src/overlays/l00_multiplayer_menu/L00_00730C20.c	match	func_L00_00730C20	level_00:.text:00730C20:180	100.00
+func_L00_00730CF0	src/overlays/l00_multiplayer_menu/L00_00730CF0.c	match	func_L00_00730CF0	level_00:.text:00730CF0:896	100.00
 func_L00_00731078	src/overlays/l00_multiplayer_menu/L00_00731078.c	match	func_L00_00731078	level_00:.text:00731078:40	100.00
 func_L00_007313A8	src/overlays/l00_multiplayer_menu/L00_007313A8.c	match	func_L00_007313A8	level_00:.text:007313A8:148	100.00
 func_L00_00732250	src/overlays/l00_multiplayer_menu/L00_00732250.c	match	func_L00_00732250	level_00:.text:00732250:80	100.00
@@ -10394,6 +10438,7 @@ func_L00_00735268	src/pal/overlays/l00_multiplayer_menu/L00_00735268.c	other	-	-
 func_L00_00735618	src/pal/overlays/l00_multiplayer_menu/L00_00735618.c	other	-	-	0.00
 func_L00_007356A0	src/overlays/shared/L00_007356A0.c	match	func_L00_007356A0	level_00:.text:007356A0:28	100.00
 func_L00_00735D58	src/overlays/l00_multiplayer_menu/L00_00735D58.c	match	func_L00_00735D58	level_00:.text:00735D58:464	100.00
+func_L00_00736220	src/overlays/l00_multiplayer_menu/L00_00736220.c	match	func_L00_00736220	level_00:.text:00736220:4064	100.00
 func_L00_00736E50	src/pal/overlays/l00_multiplayer_menu/L00_00736E50.c	other	-	-	0.00
 func_L00_00737208	src/overlays/l00_multiplayer_menu/L00_00737208.c	match	func_L00_00737208	level_00:.text:00737208:40	100.00
 func_L00_00737230	src/overlays/l00_multiplayer_menu/L00_00737230.c	match	func_L00_00737230	level_00:.text:00737230:1280	100.00
@@ -10541,6 +10586,7 @@ func_L00_0074E988	src/overlays/l00_multiplayer_menu/L00_0074E988.c	match	func_L0
 func_L00_0074EBD8	src/pal/overlays/l00_multiplayer_menu/L00_0074EBD8.c	other	-	-	0.00
 func_L00_0074EFF8	src/pal/overlays/l00_multiplayer_menu/L00_0074EFF8.c	other	-	-	0.00
 func_L00_0074F038	src/pal/overlays/l00_multiplayer_menu/L00_0074F038.c	other	-	-	0.00
+func_L00_0074F4A8	src/overlays/l00_multiplayer_menu/L00_0074F4A8.c	match	func_L00_0074F4A8	level_00:.text:0074F4A8:2720	100.00
 func_L00_0074F8C8	src/pal/overlays/l00_multiplayer_menu/L00_0074F8C8.c	other	-	-	0.00
 func_L00_0074F918	src/pal/overlays/l00_multiplayer_menu/L00_0074F918.c	other	-	-	0.00
 func_L00_0074FF50	src/overlays/l00_multiplayer_menu/L00_0074FF50.c	match	func_L00_0074FF50	level_00:.text:0074FF50:40	100.00
@@ -10644,8 +10690,10 @@ func_L00_0075E138	src/pal/overlays/l00_multiplayer_menu/L00_0075E138.c	other	-	-
 func_L00_0075EF10	src/overlays/shared/L00_0075EF10.c	match	func_L00_0075EF10	level_00:.text:0075EF10:44	100.00
 func_L00_0075EF40	src/overlays/l00_multiplayer_menu/L00_0075EF40.c	match	func_L00_0075EF40	level_00:.text:0075EF40:276	100.00
 func_L00_0075F058	src/overlays/l00_multiplayer_menu/L00_0075F058.c	match	func_L00_0075F058	level_00:.text:0075F058:28	100.00
+func_L00_0075F148	src/overlays/l00_multiplayer_menu/L00_0075F148.c	match	func_L00_0075F148	level_00:.text:0075F148:3368	100.00
 func_L00_0075FE70	src/overlays/l00_multiplayer_menu/L00_0075FE70.c	match	func_L00_0075FE70	level_00:.text:0075FE70:40	100.00
 func_L00_0075FE98	src/overlays/l00_multiplayer_menu/L00_0075FE98.c	match	func_L00_0075FE98	level_00:.text:0075FE98:16	100.00
+func_L00_0075FEA8	src/overlays/l00_multiplayer_menu/L00_0075FEA8.c	match	func_L00_0075FEA8	level_00:.text:0075FEA8:36	100.00
 func_L00_0075FED0	src/overlays/l00_multiplayer_menu/L00_0075FED0.c	match	func_L00_0075FED0	level_00:.text:0075FED0:492	100.00
 func_L00_00760000	src/pal/overlays/l00_multiplayer_menu/L00_00760000.c	other	-	-	0.00
 func_L00_007600C0	src/overlays/l00_multiplayer_menu/L00_007600C0.c	match	func_L00_007600C0	level_00:.text:007600C0:76	100.00
@@ -10665,6 +10713,7 @@ func_L00_007629E0	src/overlays/l00_multiplayer_menu/L00_007629E0.c	match	func_L0
 func_L00_00762A08	src/overlays/l00_multiplayer_menu/L00_00762A08.c	match	func_L00_00762A08	level_00:.text:00762A08:40	100.00
 func_L00_00762FA0	src/overlays/l00_multiplayer_menu/L00_00762FA0.c	match	func_L00_00762FA0	level_00:.text:00762FA0:40	100.00
 func_L00_007631A0	src/overlays/l00_multiplayer_menu/L00_007631A0.c	match	func_L00_007631A0	level_00:.text:007631A0:52	100.00
+func_L00_007631D8	src/overlays/l00_multiplayer_menu/L00_007631D8.c	match	func_L00_007631D8	level_00:.text:007631D8:648	100.00
 func_L00_00763460	src/overlays/l00_multiplayer_menu/L00_00763460.c	match	func_L00_00763460	level_00:.text:00763460:28	100.00
 func_L00_00763480	src/overlays/l00_multiplayer_menu/L00_00763480.c	match	func_L00_00763480	level_00:.text:00763480:44	100.00
 func_L00_007634B0	src/overlays/l00_multiplayer_menu/L00_007634B0.c	match	func_L00_007634B0	level_00:.text:007634B0:44	100.00
@@ -11299,6 +11348,7 @@ func_L01_003D09F8	src/overlays/shared/L01_003D09F8.c	match	func_L01_003D09F8	lev
 func_L01_003D0A00	src/overlays/shared/L01_003D0A00.c	match	func_L01_003D0A00	level_01:.text:003D0A00:208	100.00
 func_L01_003D0AD0	src/overlays/shared/L01_003D0AD0.c	match	func_L01_003D0AD0	level_01:.text:003D0AD0:80	100.00
 func_L01_003D0B20	src/overlays/shared/L01_003D0B20.c	match	func_L01_003D0B20	level_01:.text:003D0B20:80	100.00
+func_L01_003D0B70	src/overlays/shared/L01_003D0B70.c	match	func_L01_003D0B70	level_01:.text:003D0B70:360	100.00
 func_L01_003D0E28	src/pal/overlays/shared/L01_003D0E28.c	other	-	-	0.00
 func_L01_003D0EC8	src/pal/overlays/shared/L01_003D0EC8.c	other	-	-	0.00
 func_L01_003D2688	src/overlays/shared/L01_003D2688.c	match	func_L01_003D2688	level_01:.text:003D2688:316	100.00
@@ -11496,6 +11546,7 @@ func_L01_00434C20	src/overlays/shared/L01_00434C20.c	match	func_L01_00434C20	lev
 func_L01_00434C78	src/overlays/shared/L01_00434C78.c	match	func_L01_00434C78	level_01:.text:00434C78:48	100.00
 func_L01_00434DB0	src/overlays/shared/L01_00434DB0.c	match	func_L01_00434DB0	level_01:.text:00434DB0:104	100.00
 func_L01_00435A70	src/overlays/shared/L01_00435A70.c	match	func_L01_00435A70	level_01:.text:00435A70:80	100.00
+func_L01_00435AC0	src/overlays/shared/L01_00435AC0.c	match	func_L01_00435AC0	level_01:.text:00435AC0:1000	100.00
 func_L01_004368D8	src/pal/overlays/l01_dreadzone_station/L01_004368D8.c	other	-	-	0.00
 func_L01_00436928	src/pal/overlays/shared/L01_00436928.c	other	-	-	0.00
 func_L01_004379B8	src/overlays/shared/L01_004379B8.c	match	func_L01_004379B8	level_01:.text:004379B8:28	100.00
@@ -11509,6 +11560,7 @@ func_L01_0043A3E0	src/overlays/shared/L01_0043A3E0.c	match	func_L01_0043A3E0	lev
 func_L01_0043A5A8	src/overlays/shared/L01_0043A5A8.c	match	func_L01_0043A5A8	level_01:.text:0043A5A8:332	100.00
 func_L01_0043A8C8	src/overlays/shared/L01_0043A8C8.c	match	func_L01_0043A8C8	level_01:.text:0043A8C8:212	100.00
 func_L01_0043A9A0	src/overlays/shared/L01_0043A9A0.c	match	func_L01_0043A9A0	level_01:.text:0043A9A0:156	100.00
+func_L01_0043AB40	src/overlays/shared/L01_0043AB40.c	match	func_L01_0043AB40	level_01:.text:0043AB40:332	100.00
 func_L01_0043AE40	src/overlays/shared/L01_0043AE40.c	match	func_L01_0043AE40	level_01:.text:0043AE40:308	100.00
 func_L01_0043AF78	src/overlays/shared/L01_0043AF78.c	match	func_L01_0043AF78	level_01:.text:0043AF78:168	100.00
 func_L01_0043B070	src/pal/overlays/shared/L01_0043B070.c	other	-	-	0.00
@@ -12136,6 +12188,7 @@ func_L01_004B0208	src/overlays/shared/L01_004B0208.c	match	func_L01_004B0208	lev
 func_L01_004B0238	src/overlays/shared/L01_004B0238.c	match	func_L01_004B0238	level_01:.text:004B0238:296	100.00
 func_L01_004B02C8	src/pal/overlays/shared/L01_004B02C8.c	other	-	-	0.00
 func_L01_004B0310	src/pal/overlays/shared/L01_004B0310.c	other	-	-	0.00
+func_L01_004B04B8	src/overlays/shared/L01_004B04B8.c	match	func_L01_004B04B8	level_01:.text:004B04B8:64	100.00
 func_L01_004B0868	src/pal/overlays/shared/L01_004B0868.c	other	-	-	0.00
 func_L01_004B0BD8	src/pal/overlays/l01_dreadzone_station/L01_004B0BD8.c	other	-	-	0.00
 func_L01_004B0C80	src/pal/overlays/l01_dreadzone_station/L01_004B0BD8.c	other	-	-	0.00
@@ -12172,6 +12225,7 @@ func_L01_004B3F88	src/pal/overlays/shared/L01_004B3F88.c	other	-	-	0.00
 func_L01_004B3FD8	src/overlays/shared/L01_004B3FD8.c	match	func_L01_004B3FD8	level_01:.text:004B3FD8:12	100.00
 func_L01_004B3FE8	src/overlays/shared/L01_004B3FE8.c	match	func_L01_004B3FE8	level_01:.text:004B3FE8:56	100.00
 func_L01_004B4038	src/overlays/shared/L01_004B4038.c	match	func_L01_004B4038	level_01:.text:004B4038:28	100.00
+func_L01_004B4578	src/overlays/shared/L01_004B4578.c	match	func_L01_004B4578	level_01:.text:004B4578:132	100.00
 func_L01_004B48F8	src/pal/overlays/shared/L01_004B48F8.c	other	-	-	0.00
 func_L01_004B5360	src/pal/overlays/shared/L01_004B5360.c	other	-	-	0.00
 func_L01_004B5780	src/pal/overlays/l01_dreadzone_station/L01_004B5780.c	other	-	-	0.00
@@ -12403,6 +12457,7 @@ func_L01_004D50D0	src/pal/overlays/shared/L01_004D50D0.c	other	-	-	0.00
 func_L01_004D7000	src/pal/overlays/shared/L01_004D7000.c	other	-	-	0.00
 func_L01_004D7008	src/overlays/shared/L01_004D7008.c	match	func_L01_004D7008	level_01:.text:004D7008:324	100.00
 func_L01_004D71B0	src/overlays/shared/L01_004D71B0.c	match	func_L01_004D71B0	level_01:.text:004D71B0:228	100.00
+func_L01_004D8250	src/overlays/shared/L01_004D8250.c	match	func_L01_004D8250	level_01:.text:004D8250:112	100.00
 func_L01_004D88A0	src/overlays/shared/L01_004D88A0.c	match	func_L01_004D88A0	level_01:.text:004D88A0:272	100.00
 func_L01_004D8C60	src/overlays/shared/L01_004D8C60.c	match	func_L01_004D8C60	level_01:.text:004D8C60:184	100.00
 func_L01_004D8D18	src/overlays/shared/L01_004D8D18.c	match	func_L01_004D8D18	level_01:.text:004D8D18:80	100.00
@@ -12957,6 +13012,7 @@ func_L01_005757E0	src/pal/overlays/shared/L01_005757E0.c	other	-	-	0.00
 func_L01_005761A0	src/pal/overlays/L01_005761A0.c	other	-	-	0.00
 func_L01_005767F8	src/pal/overlays/shared/L01_005767F8.c	other	-	-	0.00
 func_L01_005768F8	src/pal/overlays/shared/L01_005768F8.c	other	-	-	0.00
+func_L01_00577C70	src/overlays/shared/L01_00577C70.c	match	func_L01_00577C70	level_01:.text:00577C70:252	100.00
 func_L01_00584038	src/overlays/shared/L01_00584038.c	match	func_L01_00584038	level_01:.text:00584038:16	100.00
 func_L01_00584068	src/overlays/shared/L01_00584068.c	match	func_L01_00584068	level_01:.text:00584068:56	100.00
 func_L01_005840A8	src/overlays/shared/L01_005840A8.c	match	func_L01_005840A8	level_01:.text:005840A8:112	100.00
@@ -12984,6 +13040,7 @@ func_L01_00586750	src/overlays/shared/L01_00586750.c	match	func_L01_00586750	lev
 func_L01_00586830	src/overlays/shared/L01_00586830.c	match	func_L01_00586830	level_01:.text:00586830:172	100.00
 func_L01_005868E0	src/overlays/shared/L01_005868E0.c	match	func_L01_005868E0	level_01:.text:005868E0:64	100.00
 func_L01_00588568	src/pal/overlays/shared/L01_00588568.c	other	-	-	0.00
+func_L01_00588720	src/overlays/shared/L01_00588720.c	match	func_L01_00588720	level_01:.text:00588720:300	100.00
 func_L01_00588B08	src/overlays/shared/L01_00588B08.c	match	func_L01_00588B08	level_01:.text:00588B08:184	100.00
 func_L01_00588BC0	src/overlays/shared/L01_00588BC0.c	match	func_L01_00588BC0	level_01:.text:00588BC0:168	100.00
 func_L01_00588C68	src/overlays/shared/L01_00588C68.c	match	func_L01_00588C68	level_01:.text:00588C68:88	100.00
@@ -13235,6 +13292,7 @@ func_L01_006C1388	src/overlays/shared/L01_006C1388.c	match	func_L01_006C1388	lev
 func_L01_006C14F0	src/overlays/shared/L01_006C14F0.c	match	func_L01_006C14F0	level_01:.text:006C14F0:344	100.00
 func_L01_006C2708	src/overlays/shared/L01_006C2708.c	match	func_L01_006C2708	level_01:.text:006C2708:8	100.00
 func_L02_003C56E8	src/overlays/shared/L02_003C56E8.c	match	func_L02_003C56E8	level_02:.text:003C56E8:224	100.00
+func_L02_003C57C8	src/overlays/shared/L02_003C57C8.c	match	func_L02_003C57C8	level_02:.text:003C57C8:176	100.00
 func_L02_003C5878	src/overlays/shared/L02_003C5878.c	match	func_L02_003C5878	level_02:.text:003C5878:92	100.00
 func_L02_003C5A60	src/pal/overlays/l02_catacrom_graveyard/L02_003C5A60.c	other	-	-	0.00
 func_L02_003C5B40	src/pal/overlays/shared/L02_003C5B40.c	other	-	-	0.00
@@ -13309,6 +13367,7 @@ func_L02_004CC2F0	src/overlays/shared/L02_004CC2F0.c	match	func_L02_004CC2F0	lev
 func_L02_004CC300	src/overlays/shared/L02_004CC300.c	match	func_L02_004CC300	level_02:.text:004CC300:16	100.00
 func_L02_004CC378	src/overlays/shared/L02_004CC378.c	match	func_L02_004CC378	level_02:.text:004CC378:72	100.00
 func_L02_004CCEC8	src/pal/overlays/shared/L02_004CCEC8.c	other	-	-	0.00
+func_L02_004CD420	src/overlays/shared/L02_004CD420.c	match	func_L02_004CD420	level_02:.text:004CD420:100	100.00
 func_L02_004CD488	src/overlays/shared/L02_004CD488.c	match	func_L02_004CD488	level_02:.text:004CD488:16	100.00
 func_L02_004CDB98	src/pal/overlays/shared/L02_004CDB98.c	other	-	-	0.00
 func_L02_004CDD50	src/pal/overlays/shared/L02_004CDD50.c	other	-	-	0.00
@@ -13360,11 +13419,13 @@ func_L04_0049F3E8	src/overlays/shared/L04_0049F3E8.c	match	func_L04_0049F3E8	lev
 func_L04_0049F3F8	src/overlays/shared/L04_0049F3F8.c	match	func_L04_0049F3F8	level_04:.text:0049F3F8:16	100.00
 func_L04_0049F408	src/overlays/shared/L04_0049F408.c	match	func_L04_0049F408	level_04:.text:0049F408:12	100.00
 func_L04_0049F418	src/overlays/shared/L04_0049F418.c	match	func_L04_0049F418	level_04:.text:0049F418:48	100.00
+func_L04_0049F448	src/overlays/shared/L04_0049F448.c	match	func_L04_0049F448	level_04:.text:0049F448:712	100.00
 func_L04_004A06E8	src/overlays/shared/L04_004A06E8.c	match	func_L04_004A06E8	level_04:.text:004A06E8:16	100.00
 func_L04_004A06F8	src/overlays/shared/L04_004A06F8.c	match	func_L04_004A06F8	level_04:.text:004A06F8:16	100.00
 func_L04_004A0E10	src/pal/overlays/shared/L04_004A0E10.c	other	-	-	0.00
 func_L04_004C5828	src/overlays/shared/L04_004C5828.c	match	func_L04_004C5828	level_04:.text:004C5828:60	100.00
 func_L04_004DD400	src/overlays/shared/L04_004DD400.c	match	func_L04_004DD400	level_04:.text:004DD400:40	100.00
+func_L04_004DE0A0	src/overlays/shared/L04_004DE0A0.c	match	func_L04_004DE0A0	level_04:.text:004DE0A0:60	100.00
 func_L04_004DE0E0	src/overlays/shared/L04_004DE0E0.c	match	func_L04_004DE0E0	level_04:.text:004DE0E0:232	100.00
 func_L04_004DFC88	src/pal/overlays/shared/L04_004DFC88.c	other	-	-	0.00
 func_L04_004DFCC8	src/pal/overlays/shared/L04_004DFCC8.c	other	-	-	0.00
@@ -13413,6 +13474,7 @@ func_L05_0042EA90	src/overlays/shared/L05_0042EA90.c	match	func_L05_0042EA90	lev
 func_L05_004644C8	src/overlays/shared/L05_004644C8.c	match	func_L05_004644C8	level_05:.text:004644C8:36	100.00
 func_L05_00464500	src/overlays/shared/L05_00464500.c	match	func_L05_00464500	level_05:.text:00464500:36	100.00
 func_L05_00465158	src/overlays/shared/L05_00465158.c	match	func_L05_00465158	level_05:.text:00465158:72	100.00
+func_L05_004651B8	src/overlays/shared/L05_004651B8.c	match	func_L05_004651B8	level_05:.text:004651B8:60	100.00
 func_L05_004651F8	src/overlays/shared/L05_004651F8.c	match	func_L05_004651F8	level_05:.text:004651F8:12	100.00
 func_L05_00465208	src/overlays/shared/L05_00465208.c	match	func_L05_00465208	level_05:.text:00465208:12	100.00
 func_L05_00465218	src/overlays/shared/L05_00465218.c	match	func_L05_00465218	level_05:.text:00465218:12	100.00
@@ -13472,6 +13534,7 @@ func_L05_004DB588	src/overlays/shared/L05_004DB588.c	match	func_L05_004DB588	lev
 func_L05_004DB658	src/overlays/shared/L05_004DB658.c	match	func_L05_004DB658	level_05:.text:004DB658:116	100.00
 func_L05_004DB948	src/overlays/shared/L05_004DB948.c	match	func_L05_004DB948	level_05:.text:004DB948:40	100.00
 func_L05_004DBA68	src/overlays/shared/L05_004DBA68.c	match	func_L05_004DBA68	level_05:.text:004DBA68:144	100.00
+func_L05_004DBAF8	src/overlays/l05_dark_cathedral/L05_004DBAF8.c	match	func_L05_004DBAF8	level_05:.text:004DBAF8:184	100.00
 func_L05_004DBBB0	src/overlays/shared/L05_004DBBB0.c	match	func_L05_004DBBB0	level_05:.text:004DBBB0:212	100.00
 func_L05_004DC928	src/overlays/shared/L05_004DC928.c	match	func_L05_004DC928	level_05:.text:004DC928:212	100.00
 func_L05_004DD110	src/pal/overlays/l05_dark_cathedral/L05_004DD110.c	other	-	-	0.00
@@ -13483,6 +13546,7 @@ func_L05_004DD5F0	src/pal/overlays/l05_dark_cathedral/L05_004DD5F0.c	other	-	-	0
 func_L05_004DD600	src/overlays/shared/L05_004DD600.c	match	func_L05_004DD600	level_05:.text:004DD600:372	100.00
 func_L05_004DD680	src/pal/overlays/l05_dark_cathedral/L05_004DD680.c	other	-	-	0.00
 func_L05_004DD738	src/pal/overlays/l05_dark_cathedral/L05_004DD738.c	other	-	-	0.00
+func_L05_004DD778	src/overlays/shared/L05_004DD778.c	match	func_L05_004DD778	level_05:.text:004DD778:136	100.00
 func_L05_004DD800	src/overlays/shared/L05_004DD800.c	match	func_L05_004DD800	level_05:.text:004DD800:12	100.00
 func_L05_004DD880	src/overlays/shared/L05_004DD880.c	match	func_L05_004DD880	level_05:.text:004DD880:424	100.00
 func_L05_004DE4B0	src/pal/overlays/shared/L05_004DE4B0.c	other	-	-	0.00
@@ -14048,6 +14112,7 @@ func_L41_0059F740	src/overlays/shared/L41_0059F740.c	match	func_L41_0059F740	lev
 func_L41_0059F768	src/overlays/l41_battledome_tower/L41_0059F768.c	match	func_L41_0059F768	level_41:.text:0059F768:8	100.00
 func_L41_0059F778	src/overlays/l41_battledome_tower/L41_0059F778.c	match	func_L41_0059F778	level_41:.text:0059F778:16	100.00
 func_L41_005C17C0	src/overlays/shared/L41_005C17C0.c	match	func_L41_005C17C0	level_41:.text:005C17C0:192	100.00
+func_L41_005CD438	src/overlays/l41_battledome_tower/L41_005CD438.c	match	func_L41_005CD438	level_41:.text:005CD438:68	100.00
 func_L41_005CDA90	src/overlays/l41_battledome_tower/L41_005CDA90.c	match	func_L41_005CDA90	level_41:.text:005CDA90:40	100.00
 func_L41_005D1780	src/pal/overlays/l41_battledome_tower/L41_005D1780.c	other	-	-	0.00
 func_L41_005F2E08	src/overlays/shared/L41_005F2E08.c	match	func_L41_005F2E08	level_41:.text:005F2E08:184	100.00
@@ -14614,6 +14679,7 @@ func_L00_0068FB38	src/pal/overlays/shared/L00_0068FB38.c	other	-	-	0.00
 func_L00_00695700	src/pal/overlays/shared/L00_0068FB38.c	other	-	-	0.00
 func_01EECF0C	src/pal/net/01EECF0C.c	other	-	-	0.00
 func_01EF7B14	src/pal/net/01EF7B14.c	other	-	-	0.00
+func_01EF7C5C	src/net/01EF7C5C.c	match	func_01EF7C5C	main:net.text:01EF7C5C:76	100.00
 func_01EFA118	src/pal/net/01EFA118.c	other	-	-	0.00
 func_01F05D6C	src/pal/net/01F05D6C.c	other	-	-	0.00
 func_004636C0	src/pal/game/004636C0.c	other	-	-	0.00
@@ -14642,11 +14708,13 @@ func_00147E48	src/pal/core/00147E48.c	other	-	-	0.00
 func_0014F900	src/pal/core/0014F900.c	other	-	-	0.00
 func_00151EE8	src/pal/core/00151EE8.c	other	-	-	0.00
 func_00152CC0__pal	src/pal/core/00152CC0.c	other	-	-	0.00
+func_00152DB8	src/core/00152DB8.c	match	func_00152DB8	main:core.text:00152DB8:156	100.00
 func_00153330	src/pal/core/00153330.c	other	-	-	0.00
 func_00154C00	src/pal/core/00154C00.c	other	-	-	0.00
 func_01EA4970	src/pal/net/01EA4970.c	other	-	-	0.00
 func_01EA6188	src/pal/net/01EA6188.c	other	-	-	0.00
 func_01ECEA28	src/pal/net/01ECEA28.c	other	-	-	0.00
+func_01ECEB10	src/net/01ECEB10.c	match	func_01ECEB10	main:net.text:01ECEB10:648	100.00
 func_01EE7098	src/pal/net/01EE7098.c	other	-	-	0.00
 func_01EE7260	src/pal/net/01EE7260.c	other	-	-	0.00
 func_01EF9260	src/pal/net/01EF9260.c	other	-	-	0.00
@@ -14696,10 +14764,12 @@ func_01EDEB80	src/pal/net/01EDEB80.c	other	-	-	0.00
 func_01F06A04	src/pal/net/01F06A04.c	other	-	-	0.00
 func_L01_0045A5D0	src/pal/overlays/shared/L01_0045A5D0.c	other	-	-	0.00
 func_L01_00491C08	src/pal/overlays/shared/L01_00491C08.c	other	-	-	0.00
+func_L01_00491DB8	src/overlays/shared/L01_00491DB8.c	match	func_L01_00491DB8	level_01:.text:00491DB8:328	100.00
 func_L01_005796A8	src/pal/overlays/l01_dreadzone_station/L01_005796A8.c	other	-	-	0.00
 func_L01_005EB1E0	src/pal/overlays/shared/L01_005EB1E0.c	other	-	-	0.00
 func_L02_004C5218	src/pal/overlays/shared/L02_004C5218.c	other	-	-	0.00
 func_L02_0052B7A8	src/pal/overlays/shared/L02_0052B7A8.c	other	-	-	0.00
+func_L02_00538BC8	src/overlays/shared/L02_00538BC8.c	match	func_L02_00538BC8	level_02:.text:00538BC8:116	100.00
 func_L05_00469988	src/pal/overlays/shared/L05_00469988.c	other	-	-	0.00
 func_01EEFF4C	src/pal/net/01EEFF4C.c	other	-	-	0.00
 func_L01_006C2B70	src/pal/overlays/l01_dreadzone_station/L01_006C2B70.c	other	-	-	0.00
