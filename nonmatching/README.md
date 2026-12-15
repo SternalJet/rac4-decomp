@@ -91,14 +91,12 @@ Best attempts at functions that do not match yet. They are not built; see
 | [`func_00547AC8`](game/func_00547AC8.c) | game | 64 | BYTES 3/64 |
 | [`func_004F5700`](game/func_004F5700.c) | game | 360 | BYTES 17/360 |
 | [`func_L00_006AA1F0`](shared/func_L00_006AA1F0.c) | shared | 272 | BYTES 13/272 |
-| [`func_004B9330`](game/func_004B9330.c) | game | 128 | BYTES 6/124 |
 | [`func_004BDDF8`](game/func_004BDDF8.c) | game | 624 | BYTES 30/620 |
 | [`func_01EC77C0`](net/func_01EC77C0.c) | net | 184 | BYTES 9/184 |
 | [`func_004B1F38`](game/func_004B1F38.c) | game | 512 | BYTES 25/508 |
 | [`func_L00_00528178`](l00_multiplayer_menu/func_L00_00528178.c) | l00_multiplayer_menu | 464 | BYTES 23/464 |
 | [`func_00137058`](core/func_00137058.c) | core | 160 | BYTES 8/160 |
 | [`func_0047EB98`](game/func_0047EB98.c) | game | 24 | BYTES 1/20 - the OR operand order (regmove tie); delay slot fixed by -fno-delayed-branch |
-| [`func_004DC200`](game/func_004DC200.c) | game | 200 | BYTES 10/200 |
 | [`func_00548280`](game/func_00548280.c) | game | 280 | BYTES 15/276 |
 | [`func_00146570`](core/func_00146570.c) | core | 200 | BYTES 11/200 |
 | [`func_L41_00446500`](shared/func_L41_00446500.c) | shared | 840 | BYTES 46/836 |
@@ -121,7 +119,6 @@ Best attempts at functions that do not match yet. They are not built; see
 | [`func_L00_00670708`](shared/func_L00_00670708.c) | shared | 112 | BYTES 7/108 (3 words differ) |
 | [`func_01F0639C`](net/func_01F0639C.c) | net | 120 | BYTES 8/120 |
 | [`func_001521D0`](core/func_001521D0.c) | core | 372 | BYTES 25/372 |
-| [`func_004C3140`](game/func_004C3140.c) | game | 104 | BYTES 7/104 |
 | [`func_L00_00528670`](l00_multiplayer_menu/func_L00_00528670.c) | l00_multiplayer_menu | 416 | BYTES 28/416 |
 | [`func_0011C568`](core/func_0011C568.c) | core | 116 | BYTES 8/116 |
 | [`func_004F6750`](game/func_004F6750.c) | game | 496 | BYTES 35/496 |
@@ -345,7 +342,6 @@ Best attempts at functions that do not match yet. They are not built; see
 | [`func_004F9B18`](game/func_004F9B18.c) | game | 424 | not recorded |
 | [`func_004F9D38`](game/func_004F9D38.c) | game | 496 | not recorded |
 | [`func_00501AA0`](game/func_00501AA0.c) | game | 104 | not recorded |
-| [`func_005198B8`](game/func_005198B8.c) | game | 152 | not recorded |
 | [`func_00522D00`](game/func_00522D00.c) | game | 280 | not recorded |
 | [`func_00527458`](game/func_00527458.c) | game | 40 | SIZE ours 8 / retail 40 |
 | [`func_0053D1D0`](game/func_0053D1D0.c) | game | 640 | not recorded |
